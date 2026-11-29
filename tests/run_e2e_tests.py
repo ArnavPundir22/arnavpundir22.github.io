@@ -295,7 +295,17 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         # Verify lastmod dates
         lastmods = [u.find("sm:lastmod", ns).text.strip() for u in urls if u.find("sm:lastmod", ns) is not None]
         for lm in lastmods:
-            self.assertEqual(lm, "2026-11-03", f"sitemap.xml lastmod timestamp should be '2026-11-03', found '{lm}'")
+            self.assertEqual(lm, "2026-11-29", f"sitemap.xml lastmod timestamp should be '2026-11-29', found '{lm}'")
+
+        # Verify all 4 targeted resume PDFs exist on disk and appear in sitemap.xml
+        for pdf_name in [
+            "Arnav_Pundir_Resume.pdf",
+            "Arnav_Pundir_Comprehensive_Resume.pdf",
+            "Arnav_Pundir_FullStack_Resume.pdf",
+            "Arnav_Pundir_AI_Resume.pdf",
+        ]:
+            self.assertTrue((REPO_ROOT / "public" / "Documents" / pdf_name).exists(), f"Missing {pdf_name} in public/Documents")
+            self.assertTrue(any(pdf_name in loc for loc in locs), f"public/sitemap.xml missing URL entry for {pdf_name}")
 
         # Verify all 19 WebP images in public/images/ are declared via image:loc
         images_dir = REPO_ROOT / "public" / "images"
@@ -479,7 +489,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         self.assertIn("0.40", content, "Missing cosine threshold 0.40 in llms-full.txt")
         self.assertTrue("Pose" in content or "Yaw" in content, "Missing 3D Pose Gate formulation in llms-full.txt")
         self.assertTrue("EWMA" in content or "0.30" in content, "Missing EWMA drift engine formula in llms-full.txt")
-        self.assertTrue("1,126" in content or "1126" in content, "Missing student cohort size (1,126) in llms-full.txt")
+        self.assertTrue("829" in content, "Missing verified BioSecure AI cohort size (829 students) in llms-full.txt")
 
         # Zero forbidden terms
         match = FORBIDDEN_REGEX.search(content)

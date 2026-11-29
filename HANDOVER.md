@@ -7,9 +7,26 @@ Living status record to eliminate session amnesia across AI and human developmen
 ## Current Status
 - **Repository:** `ArnavPundir22/arnavpundir22.github.io`
 - **Active Branch:** `main`
-- **Build Status:** Passing (`vite v8.3.4`, 0 errors, build time <800ms)
+- **Build Status:** Passing (`vite v8.3.4`, 0 errors, built in `931ms`)
 - **E2E Test Status:** Passing (19/19 tests across Tiers 1-4, 0 failures)
-- **Production Status:** Ready for automated GitHub Pages deployment via `.github/workflows/deploy.yml`
+- **Local Preview Lighthouse (Desktop):** `100` Performance | `100` Accessibility | `100` Best Practices | `100` SEO
+- **Production Status:** Deployed via GitHub Actions (`.github/workflows/deploy.yml`) on push to `main`
+
+---
+
+## What Was Completed in This Session (2026-11-29)
+
+### 1. All 4 Resume PDFs Replaced + Shared `resumeProfiles` Source
+- Copied all 4 newly compiled 1-page PDFs from `/home/dell/all/Resume/` into `public/Documents/`: `Arnav_Pundir_Resume.pdf` (primary default `profile.cvUrl` for the All-Rounder track), `Arnav_Pundir_Comprehensive_Resume.pdf`, `Arnav_Pundir_FullStack_Resume.pdf`, and `Arnav_Pundir_AI_Resume.pdf` (verified `Pages: 1` for all 4 inside `dist/Documents/`).
+- Exported `resumeProfiles` from `src/data/index.js` so `src/components/Navbar.jsx` (desktop dropdown + mobile drawer) and `src/components/About.jsx` reuse a single source of truth for all 4 downloads.
+
+### 2. Evidence-Backed Portfolio Content & Link Fixes
+- **BioSecure AI**: Updated cohort and benchmark metrics to `829 enrolled students across 10 programs`, `1,000+` logs, `>98.4%` empirical recognition on `249` test portraits (`cos >= 0.40`), `<1.0 ms` CPU BLAS match, 3D Pose-Gated EWMA (`alpha = 0.30`), `308` unit tests, `3,000`-op stress test, plus dual-gate hostel curfew repository reference.
+- **Live Link & Repo Repairs**: Wired `ZeroLag` to `https://zero-lag-utms.vercel.app`, updated `AuraMeet (NexusStream-RTC)` to `https://github.com/ArnavPundir22/BaatCheet` + `https://nexusstream-rtc.onrender.com`, removed parked `sevasetu.app` & unverified `1,000+` / `500+` / `40%` claims, updated `ASL Translator` to MediaPipe landmarks + TensorFlow/Keras LSTM, and reordered `FLAGSHIP_IDS` in `src/components/Projects.jsx` to `[3, 18, 1, 17, 16, 2]`.
+- **SparkTech, Institutional & Open Source Updates**: Surfaced `COER-HMS` (`React 19 + Express 5 + 930,631 clinical records ETL across 21 datasets`), `Sharthi Biotech`, `Khale Wellness`, and `GlucoTrack AI`; updated NSoC/GSSoC open-source count to `17 merged Pull Requests across 10 external repositories` (`Apr 2026 – Sep 2026`, `Global Rank #70`) and D-Coders Squad tenure/workshops (`Jan 2025 – Present`).
+
+### 3. SEO, AEO, GEO & Test Suite Synchronization
+- Updated `index.html` (`<title>`, `<meta>`, JSON-LD `Person`, `ItemList`, `FAQPage`, `<noscript>` fallback, and 4 resume links), `public/sitemap.xml` (`lastmod` `2026-11-29` + `Arnav_Pundir_Resume.pdf`), `public/llms.txt`, `public/llms-full.txt` (added sections `3.19 COER-HMS` & `3.20 GlucoTrack AI`), `README.md`, and `tests/run_e2e_tests.py`.
 
 ---
 
@@ -88,3 +105,11 @@ Living status record to eliminate session amnesia across AI and human developmen
 - **Compliance**: Verified zero speculative intellectual property or filing claims across all repository code, assets, and documentation.
 - **Deployment**: Verified git index staging and deployed changes cleanly to GitHub Pages via push to origin/main.
 - **Status**: Repository is in sync with origin/main, live deployment triggered on GitHub Actions.
+
+---
+
+### Portfolio Resume & Evidence Sync Handoff — 2026-11-29
+- **Completed**: Synced all 4 1-page PDF resumes (`Arnav_Pundir_Resume.pdf` primary default), repaired broken/parked demo links (`ZeroLag`, `BaatCheet` / `NexusStream-RTC`, removed `sevasetu.app`), surfaced `COER-HMS` (930,631 records) & `GlucoTrack AI`, and updated `BioSecure AI`, `NSoC` (`17 PRs / 10 repos`), SEO/GEO files, and `resumeProfiles` DRY reuse.
+- **Verification**: `npm run build` passed (`1.18s`), `python3 tests/run_e2e_tests.py -v` passed `19/19`, `dist/Documents/*.pdf` verified `1 page` each, all 9 local preview routes returned `HTTP 200`, and local Desktop Lighthouse scored `100` Perf / `100` A11y / `100` BP / `100` SEO.
+- **Data Parity**: Verified exact Q&A text parity across `src/data/index.js`, `index.html` JSON-LD `FAQPage`, `<noscript>`, `public/llms.txt`, and `public/llms-full.txt`.
+- **Next Step**: Review `git diff` in `/home/dell/arnavpundir22.github.io` and commit/push to `origin/main` to trigger live GitHub Pages deployment.

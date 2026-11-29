@@ -21,8 +21,8 @@ const GithubIcon = ({ className = "w-4 h-4" }) => (
   </svg>
 )
 
-// Curated flagship items for top spotlight
-const FLAGSHIP_IDS = [3, 18, 2, 1, 17, 16]
+// Curated flagship items for top spotlight (live deployments & verified COER pilot first)
+const FLAGSHIP_IDS = [3, 18, 1, 17, 16, 2]
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState('All')

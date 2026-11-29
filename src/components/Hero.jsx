@@ -43,22 +43,22 @@ export default function Hero() {
             <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 mb-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/25 text-xs font-mono font-semibold text-cyan-300 shadow-[0_0_15px_rgba(34,211,238,0.15)]">
                 <span className="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_rgba(34,211,238,0.8)]" />
-                <span>AI Engineer & Full Stack Engineer</span>
+                <span>Full-Stack &amp; Applied AI Engineer</span>
               </div>
               <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full glass-card border-white/10 text-xs font-mono text-slate-300">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_8px_rgba(52,211,153,0.8)]" />
-                <span>Available for High-Impact Roles</span>
+                <span>Open to SWE &amp; AI Internships</span>
               </div>
             </div>
 
             {/* Display Headline */}
             <h1 className="font-display text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.12] sm:leading-[1.08] mb-6">
-              Elite AI & Full-Stack <span className="gradient-text">Systems Architect</span> Building World-Class Software.
+              Full-Stack &amp; Applied AI <span className="gradient-text">Systems Engineer</span> Shipping Production Software.
             </h1>
 
             {/* Subtext */}
             <p className="text-slate-300 text-sm sm:text-base md:text-lg leading-relaxed max-w-xl mb-8 font-normal">
-              I am <span className="text-white font-semibold">{profile.name}</span>, an exceptional <strong className="text-cyan-300 font-semibold">AI Engineer & Full Stack Engineer</strong> celebrated for engineering high-throughput distributed systems, real-time computer vision engines, and resilient offline-first platforms. Additionally, I mentor over 200 developers in algorithms as the Competitive Coding Lead at{' '}
+              I am <span className="text-white font-semibold">{profile.name}</span>, a <strong className="text-cyan-300 font-semibold">Full-Stack Software Engineer</strong> building real-time web systems, offline-first PWAs, hospital ETL pipelines, and applied computer vision platforms. I also lead competitive coding workshops and contests at{' '}
               <a href={profile.dcoders} target="_blank" rel="noopener noreferrer" className="text-slate-200 hover:text-cyan-300 underline underline-offset-4 decoration-cyan-400/40 font-medium">
                 D-Coders Squad
               </a>.

@@ -1,7 +1,14 @@
 import { useRef, useState, useEffect } from 'react'
 import { motion, useInView, AnimatePresence } from 'framer-motion'
-import { profile, faqData } from '../data'
+import { profile, faqData, resumeProfiles } from '../data'
 import { Download, GraduationCap, MapPin, Briefcase, GitPullRequest, Code2, BrainCircuit, FileText, CheckCircle2, ChevronDown, Sparkles, HelpCircle } from 'lucide-react'
+
+const resumeIcons = {
+  sparkles: Sparkles,
+  file: FileText,
+  code: Code2,
+  brain: BrainCircuit,
+}
 
 const slideReveal = (delay = 0, y = 35, x = 0) => ({
   hidden: { 
@@ -91,10 +98,10 @@ export default function About() {
 
               <div className="space-y-4 text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed font-normal">
                 <p>
-                  I am a top-tier <strong className="text-white font-semibold">AI & Full-Stack Systems Engineer</strong> dedicated to building high-velocity, production-grade architectures that fuse intelligent machine learning models with resilient, low-latency user interfaces. Alongside engineering robust web systems, I serve as the Competitive Coding Lead at <strong className="text-cyan-300 font-semibold">D-Coders Squad</strong> (COER University) where I mentor over 200 developers in algorithms, complexity analysis, and system design.
+                  I am a <strong className="text-white font-semibold">Full-Stack Software Engineer &amp; Applied AI Systems Builder</strong> focused on building testable web architectures, real-time collaborative systems, and practical computer vision pipelines. I also lead competitive coding workshops, campus contests, and executive project briefings at <strong className="text-cyan-300 font-semibold">D-Coders Squad</strong> (COER University).
                 </p>
                 <p>
-                  From multi-camera forensic computer vision platforms (<strong className="text-cyan-300">TraceAI</strong>) and institutional biometric platforms (<strong className="text-cyan-300">BioSecure AI</strong>, selected for an official COER University pilot run) to zero-latency offline-first architectures (<strong className="text-cyan-300">ZeroLag</strong> with RxDB) and ephemeral WebRTC streaming (<strong className="text-cyan-300">AuraMeet</strong>), I engineer software with relentless craftsmanship, security at rest, and 95+ to 100 Lighthouse performance.
+                  From biometric campus infrastructure (<strong className="text-cyan-300">BioSecure AI</strong> deployed across 829 students with &gt;98.4% portrait test accuracy) and hospital EHR/ETL systems (<strong className="text-cyan-300">COER-HMS</strong> migrating 930,631 records) to offline-first PWAs (<strong className="text-cyan-300">ZeroLag</strong>) and ephemeral WebRTC streaming (<strong className="text-cyan-300">AuraMeet</strong>), I verify builds with unit tests and Lighthouse audits (96–97 Performance, 100 Accessibility/SEO).
                 </p>
               </div>
             </div>
@@ -129,42 +136,24 @@ export default function About() {
                       transition={{ duration: 0.15 }}
                       className="absolute left-0 bottom-full mb-2 z-50 w-full sm:w-64 max-w-[calc(100vw-48px)] rounded-2xl glass-card border border-white/10 p-2 shadow-2xl"
                     >
-                      <a
-                        href="/Documents/Arnav_Pundir_Comprehensive_Resume.pdf"
-                        download
-                        onClick={() => setDropdownOpen(false)}
-                        className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 text-xs text-slate-200 transition-colors"
-                      >
-                        <FileText className="w-4 h-4 text-purple-400" />
-                        <div>
-                          <div className="font-semibold">Comprehensive Profile</div>
-                          <div className="text-[10px] text-slate-400">All Experience & Research</div>
-                        </div>
-                      </a>
-                      <a
-                        href="/Documents/Arnav_Pundir_FullStack_Resume.pdf"
-                        download
-                        onClick={() => setDropdownOpen(false)}
-                        className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 text-xs text-slate-200 transition-colors"
-                      >
-                        <Code2 className="w-4 h-4 text-cyan-400" />
-                        <div>
-                          <div className="font-semibold">Full-Stack Specialization</div>
-                          <div className="text-[10px] text-slate-400">Next.js, React, Node, WebRTC</div>
-                        </div>
-                      </a>
-                      <a
-                        href="/Documents/Arnav_Pundir_AI_Resume.pdf"
-                        download
-                        onClick={() => setDropdownOpen(false)}
-                        className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 text-xs text-slate-200 transition-colors"
-                      >
-                        <BrainCircuit className="w-4 h-4 text-blue-400" />
-                        <div>
-                          <div className="font-semibold">AI & Vision Specialization</div>
-                          <div className="text-[10px] text-slate-400">YOLOv8, InsightFace, OpenCV</div>
-                        </div>
-                      </a>
+                      {resumeProfiles.map((item) => {
+                        const Icon = resumeIcons[item.icon] || FileText
+                        return (
+                          <a
+                            key={item.href}
+                            href={item.href}
+                            download
+                            onClick={() => setDropdownOpen(false)}
+                            className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 text-xs text-slate-200 transition-colors"
+                          >
+                            <Icon className={`w-4 h-4 ${item.accent} flex-shrink-0`} />
+                            <div>
+                              <div className="font-semibold">{item.title}</div>
+                              <div className="text-[10px] text-slate-400">{item.subtitle}</div>
+                            </div>
+                          </a>
+                        )
+                      })}
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -218,7 +207,7 @@ export default function About() {
                 Global Rank #70 · NSoC '26
               </h4>
               <p className="text-xs text-slate-300 leading-relaxed font-normal">
-                13 merged Pull Requests across 5 repositories. Implemented Fernet cryptography, secure session management, and server-side pagination.
+                17 merged Pull Requests across 10 external repositories. Shipped rotating HttpOnly cookie auth, Fernet PII encryption at rest, and strict CORS.
               </p>
             </div>
             <div className="mt-4 pt-3 border-t border-white/5 flex items-center gap-1.5 text-[11px] font-mono text-purple-300">
@@ -273,11 +262,11 @@ export default function About() {
                 Modern Full-Stack & AI
               </h4>
               <p className="text-xs text-slate-300 leading-relaxed font-normal">
-                Specialized in offline-first sync (RxDB), WebRTC multimedia, facial recognition (InsightFace), and YOLO object tracking.
+                Building React 19 / Next.js 16 frontends, Node/FastAPI services, WebRTC rooms, offline-first sync (RxDB), and InsightFace / Gemini Vision pipelines.
               </p>
             </div>
             <div className="mt-4 pt-3 border-t border-white/5 flex flex-wrap gap-1.5">
-              {['YOLOv8', 'WebRTC', 'RxDB', 'React', 'FastAPI'].map(tag => (
+              {['React 19', 'Next.js 16', 'RxDB', 'WebRTC', 'ArcFace'].map(tag => (
                 <span key={tag} className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-white/5 text-slate-300">
                   {tag}
                 </span>

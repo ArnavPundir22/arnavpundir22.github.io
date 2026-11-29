@@ -10,10 +10,16 @@ Empirical verification steps required before completing any code changes.
 npm run build
 ```
 
-## 2. Sitemap & XML Validation
+## 2. Sitemap, E2E Parity & PDF Integrity Validation
 ```bash
 # Validate sitemap is well-formed XML
 python3 -c "import xml.etree.ElementTree as ET; ET.parse('public/sitemap.xml'); print('Sitemap XML is valid')"
+
+# Run 4-tier E2E SEO/AEO/GEO/parity & production build test suite
+python3 tests/run_e2e_tests.py
+
+# Verify all 4 compiled 1-page PDFs in dist/Documents/
+for f in dist/Documents/*.pdf; do echo "$f:"; pdfinfo "$f" | grep Pages; done
 ```
 
 ## 3. Dead Code & Import Audit

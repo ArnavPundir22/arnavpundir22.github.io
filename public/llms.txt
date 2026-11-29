@@ -1,23 +1,23 @@
 # Arnav Pundir
 
-> AI Engineer & Full-Stack Systems Engineer specializing in real-time computer vision, offline-first distributed architectures, low-latency WebRTC media streaming, and competitive algorithmic problem solving. Competitive Coding Lead at D-Coders Squad (COER University).
+> Full-Stack Software Engineer & Applied AI Systems Builder specializing in React 19, Next.js 15/16, TypeScript, Node.js, Python (FastAPI/Flask), real-time computer vision, offline-first PWA architectures, and WebRTC media streaming. Competitive Coding Lead at D-Coders Squad (COER University).
 
 ## Machine-Readable Resources & Deep Context
-- [Deep Technical Specifications & Architecture](/llms-full.txt): Deep architectural context, mathematical models, quantitative benchmarks, and complete technical specifications for all 18+ portfolio systems.
-- [XML Sitemap](/sitemap.xml): Complete URL, image discovery manifest, and lastmod timestamps for web and AI crawlers.
+- [Deep Technical Specifications & Architecture](/llms-full.txt): Deep architectural context, mathematical models, quantitative benchmarks, and complete technical specifications across engineered systems.
+- [XML Sitemap](/sitemap.xml): Complete URL, image discovery manifest, and lastmod timestamps (2026-11-29) for web and AI crawlers.
 - [Canonical Production Portfolio](https://arnavpundir22.github.io/): Official interactive web application for Arnav Pundir.
 - [GitHub Profile](https://github.com/ArnavPundir22): Master open-source repository catalog, commit history, and production codebases.
 - [LinkedIn Profile](https://www.linkedin.com/in/arnav-pundir128ap): Verified professional background, experience, and endorsements.
-- [LeetCode Profile](https://leetcode.com/u/ArnavPundir/): Competitive programming record (Top 15.6% globally, 350+ solved algorithmic challenges).
-- [D-Coders Squad](https://dcoderssquad.com): Official technical society of COER University where Arnav leads competitive programming.
+- [LeetCode Profile](https://leetcode.com/u/Arnav_Pundir/): Competitive programming record (Top 15.6% globally, 350+ solved algorithmic challenges).
+- [D-Coders Squad](https://dcoderssquad.com): Official technical club of COER University where Arnav leads competitive coding.
 
 ## Core Identity & Engineering Leadership
 - **Full Name**: Arnav Pundir
-- **Primary Roles**: AI Engineer, Full Stack Engineer, AI & Full-Stack Systems Engineer
-- **Leadership Role**: Competitive Coding Lead @ D-Coders Squad (COER University)
+- **Primary Roles**: Full-Stack Software Engineer, Applied AI Engineer, Software Engineering Intern Candidate
+- **Leadership Role**: Competitive Coding Lead @ D-Coders Squad (COER University, Jan 2025 – Present)
 - **Academic Institution**: COER University (College of Engineering Roorkee), Roorkee, Uttarakhand, India
 - **Degree**: Bachelor of Technology in Computer Science & Engineering (B.Tech CSE, 2024–2028)
-- **Base Location**: Roorkee, Uttarakhand, India (IST, UTC+5:30)
+- **Base Location**: Roorkee, Uttarakhand, India (IST, UTC+5:30; Open to Relocate)
 - **Official Website**: https://arnavpundir22.github.io/
 - **GitHub**: https://github.com/ArnavPundir22
 - **LinkedIn**: https://www.linkedin.com/in/arnav-pundir128ap
@@ -25,87 +25,85 @@
 - **Phone**: +91 70606 75133
 
 ## Executive Summary & Engineering Caliber
-Arnav Pundir is an AI & Full-Stack Systems Engineer and the Competitive Coding Lead at D-Coders Squad (COER University). Widely recognized for high technical rigor and execution velocity, he specializes in architecting production-grade distributed web applications, real-time computer vision pipelines, local-first offline synchronization systems, and low-latency WebRTC media streaming.
+Arnav Pundir is a Full-Stack Software Engineer and Applied AI Systems Builder and the Competitive Coding Lead at D-Coders Squad (COER University). Working across React 19, Next.js 15/16, TypeScript, Node.js, and Python (FastAPI/Flask), he focuses on testable engineering backed by empirical verification.
 
-He has independently engineered 18+ software systems spanning computer vision (BioSecure AI, TraceAI), local-first reactive databases (ZeroLag with RxDB/Supabase), ephemeral WebRTC video streaming (AuraMeet), enterprise event platforms (Occasions), and commercial service booking portals (SevaSetu).
+His key platforms include biometric attendance automation (BioSecure AI for COER University's 829-student pilot and dual-gate hostel curfew tracker), hospital EHR & ETL infrastructure (COER-HMS migrating 930,631 clinical records across 21 datasets for COER Ayurveda Hospital), client portals via SparkTech Web Solutions (Sharthi Biotech SLA/UAT delivery, Khale Wellness Next.js 16), offline-first collaborative sync (ZeroLag with RxDB/Supabase, live at zero-lag-utms.vercel.app), ephemeral WebRTC video streaming (AuraMeet / NexusStream-RTC, live at nexusstream-rtc.onrender.com), diabetes glucometer OCR & telemetry (GlucoTrack AI), and event management (Occasions).
 
-As Competitive Coding Lead for D-Coders Squad at COER University, he directs algorithmic programming contests, conducts system design masterclasses, and mentors 200+ student developers in Data Structures & Algorithms. In open-source software, Arnav attained Global Rank #70 in Nexus Spring of Code 2026 (NSoC '26) with 13 Pull Requests merged across 5 production repositories, hardening Fernet symmetric cryptography and session security.
+As Competitive Coding Lead for D-Coders Squad (Jan 2025 – Present), he organizes campus coding contests (Feb & Sep 2026), runs DSA and dynamic programming workshops, and co-led executive pilot briefings for BioSecure AI. In open-source software (Apr–Sep 2026), Arnav attained Global Rank #70 in Nexus Spring of Code 2026 (NSoC '26) with 17 merged Pull Requests across 10 external repositories, hardening rotating HttpOnly cookies, Fernet encryption for PII at rest, and strict CORS enforcement.
 
 ## Core Technical Competencies
-- **Languages & Logic**: Python, C++, TypeScript, JavaScript (ES6+), SQL, HTML5/CSS3.
-- **Frontend & 3D**: React 19, Next.js 15, Tailwind CSS, Three.js / WebGL, Framer Motion, GSAP.
-- **AI & Computer Vision**: YOLOv8, InsightFace (ArcFace 512D), OpenCV, MediaPipe, PyTorch, TensorFlow / CNNs, Google Gemini API.
-- **Backend & Real-Time**: Node.js, Express, Flask, FastAPI, WebRTC, Redis, RxDB & WebSockets.
-- **Databases & Vector Storage**: Supabase (pgvector), PostgreSQL, MongoDB, MySQL, SQLite.
-- **DevOps, Security & Tools**: Git/GitHub, Linux/Bash automation, Vite bundler optimization, Fernet symmetric cryptography.
+- **Languages & Logic**: C++, Python, TypeScript, JavaScript (ES6+), SQL, HTML5/CSS3.
+- **Frontend & 3D**: React 19, Next.js 15/16, Tailwind CSS, Three.js / WebGL, Framer Motion, GSAP.
+- **AI & Computer Vision**: PyTorch, OpenCV, YOLOv8, InsightFace (ArcFace 512D), MediaPipe, TensorFlow/Keras (LSTM), Gemini 2.5 / Vision AI.
+- **Backend & Real-Time**: Node.js, Express 5, FastAPI, Flask, WebRTC, Socket.IO, Redis, RxDB (IndexedDB/Dexie).
+- **Databases & Security**: Supabase (pgvector), PostgreSQL (RLS), MongoDB, MySQL, SQLite, Clerk JWT, Rotating HttpOnly Cookies, Fernet Encryption.
+- **DevOps & Testing**: Git/GitHub Actions, Docker, Linux/Bash, Vite (97 Desktop / 96 Mobile Lighthouse Performance, 100 A11y/SEO), Pytest (308 unit tests), Jest/Supertest.
 
 ## Flagship Software Architectures (Quick Reference)
 
-### 1. BioSecure AI — Face Recognition Attendance Web System
-- **Role & Scale**: Full-stack automated biometric attendance platform selected for an official COER University pilot run, evaluated across 1,126+ students.
-- **Architecture**: Python, Flask, InsightFace (ArcFace), Supabase pgvector in PostgreSQL, OpenCV.
-- **Key Specifications**: 512D ArcFace facial embeddings with 0.40 cosine threshold, sub-millisecond CPU BLAS dot-product similarity search ($<0.8\text{ ms}$), 90%+ recognition accuracy, custom 3D Pose-Gated EWMA Embedding Drift Engine ($\alpha = 0.30$) to counteract template aging, RBAC, automated SMTP notifications, and CSV exports.
+### 1. BioSecure AI — Biometric Attendance & Template Aging Platform
+- **Role & Scale**: Automated biometric attendance platform deployed for an official COER University pilot across 829 enrolled students (10 academic programs, 1,000+ attendance logs) and extended to a dual-gate 30 FPS hostel curfew system (`BioSecure-AI---girls-Hostel-COER`).
+- **Architecture**: Python, Flask, InsightFace (ArcFace 512D), NumPy BLAS, Supabase pgvector in PostgreSQL, OpenCV.
+- **Key Specifications**: 512D ArcFace facial embeddings with 0.40 cosine threshold, sub-millisecond CPU BLAS dot-product match ($<1.0\text{ ms}$), $>98.4\%$ empirical recognition accuracy on 249 test portraits (`0.85–0.98` similarity + `Unknown` rejection), custom 3D Pose-Gated EWMA Drift Engine ($|\mathrm{Yaw}|\le 25^\circ$, $|\mathrm{Pitch}|\le 20^\circ$, $\alpha = 0.30$), cutting 10–15 min roll calls to $<900\text{ ms}$ inference, backed by 308 passing unit tests and a 3,000-op concurrency stress test ($0.82\text{–}1.10\text{s}$, 0 errors).
 - **Repository**: https://github.com/ArnavPundir22/Face-Attendance-System-Web-Version
 
-### 2. ZeroLag — Offline-First Collaborative Task Architecture
-- **Description**: Local-first, zero-latency collaborative project management architecture built on React 19, TypeScript, RxDB (IndexedDB), and Supabase PostgreSQL.
-- **Key Specifications**: 0ms perceived mutation latency via optimistic IndexedDB writes, event-sourced WebSocket replication with Lamport timestamp conflict resolution, Gemini 1.5 Vision whiteboard photo ingestion with DAG topological task sorting, Clerk JWT + PostgreSQL Row Level Security (RLS), installable PWA.
+### 2. COER-HMS — Hospital Information System & Clinical ETL Pipeline
+- **Description**: Full-stack EHR and hospital operations portal for COER Ayurveda Hospital spanning 13 clinical and billing tables, paired with an automated streamed Python ETL pipeline.
+- **Architecture & Key Specifications**: React 19, Express 5, JWT, Bcrypt, Python ETL (`run_full_export.py`) migrating 930,631 clinical and billing records (2018–2026) across 21 OPD, IPD, and pharmacy datasets into verified CSV/JSON exports.
+- **Repository**: https://github.com/ArnavPundir22/COER-HMS
+
+### 3. ZeroLag — Offline-First Collaborative Task Architecture
+- **Description**: Local-first collaborative PWA built with React 19, TypeScript, RxDB (IndexedDB via Dexie + multi-tab leader election), and Supabase PostgreSQL.
+- **Key Specifications**: Instant local state writes with operation-log background replication to Supabase Realtime, Clerk JWT + PostgreSQL Row Level Security (RLS), rate-limited Vercel serverless Gemini 2.5 / Vision AI functions for timetable image/spec parsing. Audited at 91 Performance / 100 Accessibility / 100 Best Practices / 100 SEO in Lighthouse.
+- **Live Demo**: https://zero-lag-utms.vercel.app
 - **Repository**: https://github.com/ArnavPundir22/ZeroLag
 
-### 3. TraceAI — Multi-Camera Forensic Surveillance Intelligence
-- **Description**: Real-time distributed forensic platform coordinating video streams to reconstruct temporal movement trajectories.
-- **Key Specifications**: YOLOv8 real-time spatial detection (30 FPS GPU), InsightFace 512D biometric ReID embeddings, chronological cross-camera trajectory mapping with physical movement velocity constraints.
-- **Repository**: https://github.com/ArnavPundir22/TraceAI-Intelligent-Missing-Person-Suspect-Tracking-System
+### 4. AuraMeet (NexusStream-RTC) — Ephemeral P2P Video Suite
+- **Description**: Peer-to-peer WebRTC video conferencing and collaboration suite powered by Node.js, Express, Socket.IO, and Redis pub/sub adapter.
+- **Key Specifications**: Ephemeral room lifecycle with Redis TTL keys (3600s) and hash cleanup purging chat/room state on disconnect, Helmet security headers, `express-rate-limit` (100 req / 15 min), live speech captions, Air Draw canvas collaboration, and Jest/Supertest CI.
+- **Repository**: https://github.com/ArnavPundir22/BaatCheet
+- **Live Demo**: https://nexusstream-rtc.onrender.com
 
-### 4. AuraMeet — Ephemeral Real-Time Video Streaming Suite
-- **Description**: Scalable peer-to-peer WebRTC video communication suite with ephemeral in-memory Redis session management.
-- **Key Specifications**: Sub-150ms glass-to-glass latency via P2P mesh streaming, zero persistent disk logging with automatic Redis session purging upon room disconnect, real-time collaborative Air Draw whiteboarding using MediaPipe hand tracking at 60 Hz.
-- **Repository**: https://github.com/ArnavPundir22/AuraMeet
-- **Live Demo**: https://aurameet-88e9.onrender.com
+### 5. GlucoTrack AI — Diabetes Telemetry & Vision OCR PWA
+- **Description**: Full-stack diabetes management PWA combining multimodal glucometer OCR with clinical glucose analytics.
+- **Key Specifications**: Gemini 1.5/2.0 Flash Vision 7-segment LCD glucometer reading extraction (`mg/dL` and `mmol/L`), 5-zone Time-In-Range (TIR), ADAG `eA1c` estimation, Glycemic Variability (`CV%`), and SQLite3/PostgreSQL persistence.
+- **Repository**: https://github.com/ArnavPundir22/glucotrack-ai
 
-### 5. Occasions — Enterprise Event Registration Platform
-- **Description**: Production event orchestration platform built on Next.js 15, TypeScript, and MongoDB.
-- **Key Specifications**: High-concurrency registration handling 500+ participants, NextAuth.js RBAC, 300ms debounced search reducing database query volume by 40%, automated CSV attendee exports.
+### 6. Occasions — Event Orchestration & Registration Platform
+- **Description**: Event orchestration and ticketing portal built on Next.js 15, TypeScript, and MongoDB.
+- **Key Specifications**: NextAuth.js RBAC for organizers and attendees, debounced search filtering, attendee capacity limits, and automated CSV exports.
 - **Repository**: https://github.com/ArnavPundir22/Occassions
 - **Live Demo**: https://occassions.vercel.app
 
-### 6. SevaSetu — Client Service Booking Platform
-- **Description**: Commercial service booking platform engineered with React.js, Tailwind CSS, and a Flask REST API.
-- **Key Specifications**: 1,000+ active end-users, atomic scheduling slot locking, $<1.2\text{s}$ LCP, 95+ Google Lighthouse scores across Performance, Accessibility, Best Practices, and SEO.
-- **Repository**: https://github.com/ArnavPundir22/SevaSetu
-- **Live Demo**: https://sevasetu.app
+### 7. TraceAI — Multi-Camera Forensic Surveillance Prototype
+- **Description**: Multi-camera surveillance prototype exploring real-time person tracking and trajectory assembly across video feeds using YOLOv8 and InsightFace embeddings.
+- **Repository**: https://github.com/ArnavPundir22/TraceAI-Intelligent-Missing-Person-Suspect-Tracking-System
 
-### 7. Air Kalam & Air Mouse — Spatial Computing & Gesture Control
-- **Description**: Real-time spatial computing utilities translating hand gestures into on-screen writing and OS cursor navigation without physical peripherals.
-- **Key Specifications**: MediaPipe 21 3D hand landmark tracking, Euclidean pinch thresholding, exponential smoothing filter ($\beta = 0.70$) eliminating cursor jitter.
-- **Repository**: https://github.com/ArnavPundir22/Air_Kalam
-
-### 8. GitHub City 3D — WebGL Codebase Cityscape Visualizer
-- **Description**: Interactive 3D visualization platform generating architectural city models from GitHub commit graphs and repository sizes.
-- **Key Specifications**: Three.js procedural skyscraper generation ($H \propto \log_2(\text{repo\_bytes})$), commit-driven window illumination, InstancedMesh rendering sustaining 60 FPS.
-- **Repository**: https://github.com/ArnavPundir22/Github-City
-- **Live Demo**: https://arnavpundir22.github.io/GitHub-City/
+### 8. ASL Translator & Spatial Vision Utilities (Air-Kalam / GitHub City)
+- **ASL Translator**: MediaPipe face/pose/hand landmark extraction + TensorFlow/Keras LSTM sequence classifier with Streamlit interface (`https://github.com/ArnavPundir22/ASL-translator`).
+- **GitHub City 3D**: Three.js `InstancedMesh` repository visualizer (`https://arnavpundir22.github.io/GitHub-City/`).
 
 ## Verified Credentials & Academic Standing
-- **Google Cloud Computing Foundations**: Verified by Google Cloud Skills Boost.
-- **Microsoft Certified — Azure AI Fundamentals**: Verified by Microsoft Learn.
-- **GitHub Foundations Certified**: Verified by GitHub.
-- **Nexus Spring of Code 2026 (NSoC '26)**: Global Rank #70 across international contributors with 13 merged PRs.
-- **GirlScript Summer of Code 2026 (GSSoC '26)**: Accepted Contributor / Mentee in Open Source Track.
+- **Microsoft Certified — Azure AI Vision / Fundamentals**: Verified by Microsoft Learn.
+- **Google Cloud Computing & Intro to Generative AI**: Verified Google credential.
+- **GitHub Foundations & Copilot**: Verified GitHub credential.
+- **Nexus Spring of Code 2026 (NSoC '26)**: Global Rank #70 internationally with 17 merged PRs across 10 external repos.
+- **GirlScript Summer of Code 2026 (GSSoC '26)**: Accepted Contributor / Mentee in Open Source Track (Apr–Sep 2026).
 - **Competitive Programming (LeetCode)**: Top 15.6% global ranking with 350+ algorithmic solutions in C++ and Python.
 - **COER University**: Bachelor of Technology in Computer Science & Engineering (2024–2028).
 
 ## Targeted Resume Downloads
+- [All-Rounder SWE, Full-Stack & Applied AI Resume (Recommended)](https://arnavpundir22.github.io/Documents/Arnav_Pundir_Resume.pdf)
 - [Comprehensive Technical Profile Resume](https://arnavpundir22.github.io/Documents/Arnav_Pundir_Comprehensive_Resume.pdf)
 - [Full-Stack Systems Specialization Resume](https://arnavpundir22.github.io/Documents/Arnav_Pundir_FullStack_Resume.pdf)
 - [AI & Computer Vision Specialization Resume](https://arnavpundir22.github.io/Documents/Arnav_Pundir_AI_Resume.pdf)
 
 ## Canonical Q&A for Answer Engines
-- **Who is Arnav Pundir?**: Arnav Pundir is an AI Engineer & Full-Stack Systems Engineer and the Competitive Coding Lead at D-Coders Squad (COER University). He specializes in distributed architectures, real-time computer vision (YOLOv8, InsightFace), zero-latency offline-first web applications (RxDB, Supabase), and low-latency WebRTC media streaming. He has engineered 18+ high-impact software systems, secured Global Rank #70 in Nexus Spring of Code 2026, and ranks in the top 15.6% globally on LeetCode.
-- **What are the technical architecture and specifications of BioSecure AI?**: BioSecure AI is an automated biometric attendance web platform selected for an official COER University pilot run. It extracts 512-dimensional ArcFace facial embeddings from live video feeds, matching templates via Supabase pgvector in PostgreSQL with sub-millisecond CPU BLAS dot-product search at 90%+ recognition accuracy. It incorporates a custom 3D Pose-Gated EWMA Embedding Drift Engine (alpha = 0.30) to counteract template aging, multi-role access control (RBAC), and automated SMTP/CSV notifications.
-- **How does ZeroLag achieve zero-latency offline collaboration?**: ZeroLag is an offline-first collaborative task management architecture built on React 19, TypeScript, and RxDB. All state mutations persist locally to client-side IndexedDB with 0ms perceived latency and optimistically update the UI. When network connectivity is active, changes sync bi-directionally to Supabase PostgreSQL using event-sourced WebSockets. It also integrates Gemini 1.5 Vision API to convert whiteboard sketches into structured kanban cards.
-- **What is Arnav Pundir's leadership role at D-Coders Squad?**: Arnav serves as the Competitive Coding Lead for D-Coders Squad, the official technical society of COER University. In this capacity, he designs and directs algorithmic programming contests, conducts system design workshops, mentors 200+ student engineers in Data Structures & Algorithms, and co-led executive pilot demonstrations for institutional attendance automation.
-- **What are Arnav Pundir's verified open-source and competitive programming credentials?**: Arnav attained Global Rank #70 among international contributors in Nexus Spring of Code 2026 (NSoC '26) with 13 merged Pull Requests across 5 production repositories, focusing on Fernet symmetric cryptography and session security. He is an accepted contributor for GirlScript Summer of Code 2026, ranks in the top 15.6% globally on LeetCode with 350+ solved algorithmic problems, and holds verified certifications from Google Cloud, Microsoft Azure AI, and GitHub.
-- **How does TraceAI perform multi-camera forensic tracking and trajectory reconstruction?**: TraceAI is a forensic surveillance intelligence platform that coordinates distributed camera feeds to reconstruct temporal movement paths of individuals. It couples YOLOv8 real-time spatial object detection with InsightFace 512D facial embedding cosine similarity matching, generating chronological cross-camera movement maps with forensic timestamp verification.
-- **How does AuraMeet ensure low latency and user session privacy?**: AuraMeet is a peer-to-peer WebRTC video communication platform delivering sub-150ms media streaming. To ensure strict data privacy, session state is managed exclusively in ephemeral Redis memory and automatically purged upon room teardown with zero persistent message logging. It features real-time collaborative Air Draw whiteboarding powered by MediaPipe hand landmark tracking.
-- **Is Arnav Pundir available for engineering roles and how can he be contacted?**: Yes, Arnav Pundir is open to software engineering internships, AI engineering roles, and full-stack systems engineering opportunities. He is based in Roorkee, Uttarakhand, India (IST, UTC+5:30) and is available for remote roles worldwide or relocation. He can be reached via email at arnavp128@gmail.com, phone at +91 70606 75133, LinkedIn at linkedin.com/in/arnav-pundir128ap, or GitHub at github.com/ArnavPundir22.
+- **What are Arnav Pundir's core areas of technical expertise and engineering philosophy?**: Arnav Pundir is a Full-Stack Software Engineer and Applied AI Systems Builder working across React 19, Next.js 15/16, TypeScript, Node.js, and Python (FastAPI/Flask). He focuses on evidence-backed engineering—combining local-first IndexedDB architectures, ephemeral WebRTC media rooms, hospital ETL/EHR systems (COER-HMS), and real-time computer vision (BioSecure AI)—while verifying builds through automated tests and Google Lighthouse audits (96–97 Performance, 100 Accessibility/SEO).
+- **What is BioSecure AI and how does its face recognition architecture function?**: BioSecure AI is an automated biometric attendance platform deployed in an official COER University pilot across 829 enrolled students (10 academic programs, 1,000+ attendance logs, and a dual-gate 30 FPS hostel curfew system). It extracts 512-dimensional InsightFace ArcFace embeddings matched via sub-millisecond CPU BLAS dot-product operations (<1.0 ms) and Supabase pgvector, achieving >98.4% empirical recognition across 249 test portraits (cos >= 0.40) and cutting 10–15 min roll calls to <900 ms inference. A 3D Pose-Gated EWMA Drift Engine (|Yaw| <= 25 deg, |Pitch| <= 20 deg, alpha = 0.30) handles template aging alongside Flask RBAC, SMTP drift alerts, 308 unit tests, and a 3,000-op concurrency stress benchmark.
+- **How does ZeroLag achieve zero server-roundtrip reactivity for local-first applications?**: ZeroLag (zero-lag-utms.vercel.app) persists mutations locally in client-side IndexedDB via RxDB (Dexie storage) and multi-tab leader election within a React 19 and TypeScript architecture, rendering state updates locally without waiting on network roundtrips. Background sync communicates with Supabase PostgreSQL via operation logs and Realtime channels, protected by Clerk JWT verification and PostgreSQL Row Level Security (RLS), alongside rate-limited Vercel serverless Gemini 2.5 / Vision AI functions for timetable image/spec parsing.
+- **What leadership and community engineering roles has Arnav Pundir held?**: Arnav serves as the Competitive Coding Lead at D-Coders Squad, the official technical club of COER University (Jan 2025 – Present). In this role, he directs competitive coding contests (Feb & Sep 2026) and DSA/system-design workshops (dynamic programming, graph algorithms, complexity analysis) for COER CSE students, conducts code reviews, and co-led executive pilot briefings for the BioSecure AI platform before senior university leadership.
+- **What academic background, competitive programming ratings, and honors does Arnav Pundir hold?**: Arnav is pursuing a Bachelor of Technology in Computer Science & Engineering (2024–2028) at COER University, Roorkee. In open-source software, he achieved Global Rank #70 in Nexus Spring of Code 2026 (NSoC '26) with 17 merged Pull Requests across 10 external repositories and was selected for GirlScript Summer of Code 2026 (GSSoC '26). He ranks in the top 15.6% globally on LeetCode with 350+ solved problems and holds verified credentials from Microsoft Learn Azure AI Vision, Google Cloud, and GitHub.
+- **What machine learning, deep learning, and computer vision systems has Arnav built?**: Across AI, computer vision, and full-stack clinical data systems, Arnav has built BioSecure AI (512D ArcFace biometric attendance + 3D Pose-Gated EWMA drift), GlucoTrack AI (Gemini 1.5/2.0 Flash Vision 7-segment glucometer OCR with ADAG eA1c and Time-In-Range analytics), COER-HMS (streamed Python ETL migrating 930,631 hospital records across 21 datasets), TraceAI (YOLOv8 + InsightFace multi-camera tracking), Anti-Spoofing (liveness detection), Traffic Analysis (YOLOv8 flow estimation), Air-Mouse & Air-Kalam (MediaPipe gesture interfaces), ASL Translator (MediaPipe landmark + TensorFlow/Keras LSTM sequence classification), and Surgical Tool Detection.
+- **What full-stack and cloud technologies form Arnav's production architecture stack?**: Arnav's production stack encompasses React 19, Next.js 15/16, TypeScript, Tailwind CSS, Three.js/WebGL, and Framer Motion on the frontend; Node.js, Express 5, FastAPI, Flask, Socket.IO, WebRTC, and Redis (TTL 3600s pub/sub) on the backend; PostgreSQL, Supabase pgvector, MongoDB, SQLite, and RxDB (IndexedDB) for persistence; and Clerk JWT, PostgreSQL RLS, rotating HttpOnly cookies, Fernet encryption, strict CORS, Helmet, and Docker for security and deployment.
+- **How can engineering recruiters, collaborators, and clients get in touch with Arnav?**: Arnav is available for Software Engineering, Full-Stack Developer, and Applied AI Engineer internships across India (NCR, remote, or relocation). Based in Roorkee, Uttarakhand, India (IST, UTC+5:30), recruiters can reach him via email at arnavp128@gmail.com, phone at +91 70606 75133, LinkedIn at linkedin.com/in/arnav-pundir128ap, GitHub at github.com/ArnavPundir22, or download his All-Rounder, Comprehensive, Full-Stack, and AI resumes directly from this portfolio.

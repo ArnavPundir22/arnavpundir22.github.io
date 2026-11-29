@@ -1,7 +1,14 @@
 import { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { FileText, Code2, BrainCircuit, ChevronDown, Menu, X, ArrowUpRight } from 'lucide-react'
-import { profile } from '../data'
+import { FileText, Code2, BrainCircuit, Sparkles, ChevronDown, Menu, X, ArrowUpRight } from 'lucide-react'
+import { profile, resumeProfiles } from '../data'
+
+const resumeIcons = {
+  sparkles: Sparkles,
+  file: FileText,
+  code: Code2,
+  brain: BrainCircuit,
+}
 
 const links = [
   { label: 'Home',      href: '#home' },
@@ -157,48 +164,26 @@ export default function Navbar() {
                   <p className="text-[10px] uppercase font-mono tracking-wider text-slate-400 px-3 py-1 font-semibold">
                     Curated Profiles
                   </p>
-                  <a
-                    href="/Documents/Arnav_Pundir_Comprehensive_Resume.pdf"
-                    download
-                    onClick={() => setResumeOpen(false)}
-                    className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 text-xs text-slate-200 hover:text-cyan-300 transition-colors group"
-                  >
-                    <div className="p-1.5 rounded-lg bg-cyan-500/10 text-cyan-400 group-hover:bg-cyan-500/20">
-                      <FileText className="w-3.5 h-3.5" />
-                    </div>
-                    <div>
-                      <div className="font-semibold">Comprehensive Resume</div>
-                      <div className="text-[10px] text-slate-400">Full Profile & Track Record</div>
-                    </div>
-                  </a>
-                  <a
-                    href="/Documents/Arnav_Pundir_FullStack_Resume.pdf"
-                    download
-                    onClick={() => setResumeOpen(false)}
-                    className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 text-xs text-slate-200 hover:text-cyan-300 transition-colors group"
-                  >
-                    <div className="p-1.5 rounded-lg bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20">
-                      <Code2 className="w-3.5 h-3.5" />
-                    </div>
-                    <div>
-                      <div className="font-semibold">Full-Stack Resume</div>
-                      <div className="text-[10px] text-slate-400">React, Next.js, Node & APIs</div>
-                    </div>
-                  </a>
-                  <a
-                    href="/Documents/Arnav_Pundir_AI_Resume.pdf"
-                    download
-                    onClick={() => setResumeOpen(false)}
-                    className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 text-xs text-slate-200 hover:text-cyan-300 transition-colors group"
-                  >
-                    <div className="p-1.5 rounded-lg bg-purple-500/10 text-purple-400 group-hover:bg-purple-500/20">
-                      <BrainCircuit className="w-3.5 h-3.5" />
-                    </div>
-                    <div>
-                      <div className="font-semibold">AI & Computer Vision</div>
-                      <div className="text-[10px] text-slate-400">YOLO, InsightFace & OpenCV</div>
-                    </div>
-                  </a>
+                  {resumeProfiles.map((item) => {
+                    const Icon = resumeIcons[item.icon] || FileText
+                    return (
+                      <a
+                        key={item.href}
+                        href={item.href}
+                        download
+                        onClick={() => setResumeOpen(false)}
+                        className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 text-xs text-slate-200 hover:text-cyan-300 transition-colors group"
+                      >
+                        <div className={`p-1.5 rounded-lg ${item.bgTint}`}>
+                          <Icon className="w-3.5 h-3.5" />
+                        </div>
+                        <div>
+                          <div className="font-semibold">{item.title}</div>
+                          <div className="text-[10px] text-slate-400">{item.subtitle}</div>
+                        </div>
+                      </a>
+                    )
+                  })}
                 </motion.div>
               )}
             </AnimatePresence>
@@ -260,33 +245,21 @@ export default function Navbar() {
               <span className="text-[10px] font-mono uppercase tracking-wider text-slate-500 px-2 block font-semibold">
                 Download Targeted Resumes
               </span>
-              <a
-                href="/Documents/Arnav_Pundir_Comprehensive_Resume.pdf"
-                download
-                onClick={() => setMenuOpen(false)}
-                className="flex items-center gap-2.5 py-2 px-3 rounded-xl text-xs font-medium bg-white/[0.03] border border-white/5 text-slate-300 hover:bg-white/10"
-              >
-                <FileText className="w-3.5 h-3.5 text-purple-400 flex-shrink-0" />
-                <span>Comprehensive Profile</span>
-              </a>
-              <a
-                href="/Documents/Arnav_Pundir_FullStack_Resume.pdf"
-                download
-                onClick={() => setMenuOpen(false)}
-                className="flex items-center gap-2.5 py-2 px-3 rounded-xl text-xs font-medium bg-white/[0.03] border border-white/5 text-slate-300 hover:bg-white/10"
-              >
-                <Code2 className="w-3.5 h-3.5 text-cyan-400 flex-shrink-0" />
-                <span>Full-Stack Specialization</span>
-              </a>
-              <a
-                href="/Documents/Arnav_Pundir_AI_Resume.pdf"
-                download
-                onClick={() => setMenuOpen(false)}
-                className="flex items-center gap-2.5 py-2 px-3 rounded-xl text-xs font-medium bg-white/[0.03] border border-white/5 text-slate-300 hover:bg-white/10"
-              >
-                <BrainCircuit className="w-3.5 h-3.5 text-blue-400 flex-shrink-0" />
-                <span>AI & Vision Specialization</span>
-              </a>
+              {resumeProfiles.map((item) => {
+                const Icon = resumeIcons[item.icon] || FileText
+                return (
+                  <a
+                    key={item.href}
+                    href={item.href}
+                    download
+                    onClick={() => setMenuOpen(false)}
+                    className="flex items-center gap-2.5 py-2 px-3 rounded-xl text-xs font-medium bg-white/[0.03] border border-white/5 text-slate-300 hover:bg-white/10"
+                  >
+                    <Icon className={`w-3.5 h-3.5 ${item.accent} flex-shrink-0`} />
+                    <span>{item.mobileLabel}</span>
+                  </a>
+                )
+              })}
             </div>
 
             <div className="pt-2">

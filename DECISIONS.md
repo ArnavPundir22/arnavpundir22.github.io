@@ -42,3 +42,13 @@ Record of technical decisions and architectural choices for Arnav Pundir Portfol
   - Leaving generic disclaimer language in comments: Rejected because all ungrounded or speculative claims must be completely eliminated across the entire repository.
   - Tracking agent work directories in git: Rejected because agent scratchpads and execution logs are internal development artifacts.
 - **Rationale:** Strict adherence to authentic engineering facts reinforces professional credibility with academic institutions, engineering teams, and technical recruiters. Ignoring `.agents/` maintains a clean, production-ready repository tree.
+
+---
+
+## 2026-11-29: Evidence-Backed Portfolio Sync, All-Rounder Resume Addition & Shared `resumeProfiles` Source
+- **Decision:** Updated all 4 1-page PDF resumes in `public/Documents/` (naming the primary default `Arnav_Pundir_Resume.pdf`), centralized the 4-item `resumeProfiles` list in `src/data/index.js` for reuse across `Navbar.jsx` and `About.jsx`, replaced broken/parked demo links (`aurameet-88e9.onrender.com` -> `nexusstream-rtc.onrender.com`, `ArnavPundir22/AuraMeet` -> `BaatCheet`, `sevasetu.app` removed, `ZeroLag` wired to `https://zero-lag-utms.vercel.app`), and synchronized verified metrics across `src/data/`, `index.html` (JSON-LD + `<noscript>`), `public/sitemap.xml`, `public/llms.txt`, `public/llms-full.txt`, and `tests/run_e2e_tests.py`.
+- **Context:** Audit of local repositories, GitHub Search API, and headless Lighthouse checks showed stale counts (`13 PRs / 5 repos` vs verified `17 merged PRs / 10 external repos`; `1,126+` vs verified `829` enrolled BioSecure AI students across `10` programs and `>98.4%` empirical recognition across `249` test portraits; missing `COER-HMS` 930,631-record ETL & `GlucoTrack AI`), plus HTTP 404/parked external links and duplicated resume dropdown markup across 3 UI blocks.
+- **Alternatives Considered:**
+  - Duplicating the 4th resume `<a>` block manually across `Navbar.jsx` (desktop & mobile) and `About.jsx`: Rejected under DRY / Ponytail rules in favor of exporting `resumeProfiles` from `src/data/index.js`.
+  - Adding `COER-HMS` and `GlucoTrack AI` cards without screenshots to `projects`: Rejected to avoid broken `<img>` fallbacks or synthetic screenshots; surfaced both systems cleanly in `experience` (SparkTech & Institutional Systems), `faqData`, `llms.txt`, and `llms-full.txt` while preserving all 19 verified `.webp` assets.
+- **Rationale:** Ensures 100% consistency between resume PDFs, React UI components, structured SEO/GEO graphs, and automated E2E parity checks without bloating the bundle or introducing unverified claims.

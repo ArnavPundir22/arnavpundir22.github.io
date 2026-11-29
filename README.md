@@ -18,10 +18,10 @@ Engineered with modern frontend standards (React 19, Vite, Tailwind CSS, Framer 
 ## Core Architecture & Engineering Capabilities
 
 1. **Real-Time Computer Vision & Edge AI**
-   - High-throughput biometric face verification using 512-dimensional ArcFace deep feature embeddings mapped onto a unit hypersphere ($\|\mathbf{x}\|_2 = 1$).
-   - Vectorized CPU BLAS dot-product similarity matching executing in $< 0.8\text{ ms}$ over $1,126+$ templates without requiring GPU acceleration.
+   - Biometric face verification using 512-dimensional ArcFace deep feature embeddings mapped onto a unit hypersphere ($\|\mathbf{x}\|_2 = 1$).
+   - Vectorized CPU BLAS dot-product similarity matching executing in $< 1.0\text{ ms}$ across 829 enrolled student templates (`10` programs, `1,000+` logs, $>98.4\%$ accuracy on `249` test portraits at $\cos \ge 0.40$).
    - 3D head pose estimation gating ($|\text{Yaw}| \le 25^\circ, |\text{Pitch}| \le 20^\circ$) coupled with an Exponentially Weighted Moving Average (EWMA, $\alpha = 0.30$) template aging engine to mitigate biometric drift.
-   - Multi-stage liveness verification integrating 2D FFT moiré frequency analysis and Eye Aspect Ratio (EAR) blink detection.
+   - 308 unit tests passing alongside a 3,000-op concurrency stress benchmark (`0.82–1.10s`, 0 errors), plus a dual-gate 30 FPS hostel curfew extension.
 
 2. **Local-First Reactive Synchronization & Offline Data State**
    - Zero-latency client mutation architectures utilizing RxDB and client-side IndexedDB persistence.
@@ -91,16 +91,16 @@ The platform implements an advanced discoverability engine designed to serve hum
 
 | System Name | Primary Technology Stack | Key Architectural Metric / Innovation | System Focus |
 |:---|:---|:---|:---|
-| **BioSecure AI** | Python, ArcFace, BLAS, Supabase pgvector, Flask, React | 512D ArcFace embeddings, $<0.8\text{ ms}$ CPU BLAS search, EWMA aging engine ($\alpha = 0.30$) | Production-grade biometric attendance system selected for official COER University pilot run across 1,126+ students. |
-| **ZeroLag** | React 19, RxDB, IndexedDB, Supabase Realtime, Gemini Vision | $0\text{ ms}$ perceived mutation latency, Lamport logical clocks | Local-first task manager with offline state persistence and vision-driven AI task extraction. |
-| **TraceAI** | Python, OpenCV, YOLOv8, DeepSORT, PyTorch, FastAPI | Multi-camera object tracking with cross-camera feature re-identification | Forensic surveillance intelligence platform for forensic video review and incident clustering. |
-| **AuraMeet** | WebRTC, Redis, Node.js, MediaPipe, Canvas API | Sub-150ms glass-to-glass latency, ephemeral zero-logging Redis rooms | Secure peer-to-peer video conference platform with real-time AI gesture controls. |
-| **Occasions** | Next.js 15, PostgreSQL, Prisma, Tailwind CSS, Redis | 500+ concurrent attendees, 300ms input debouncing reducing queries by 40% | Full-stack event discovery, dynamic ticket reservation, and QR badge verification system. |
-| **SevaSetu** | React, Node.js, Express, PostgreSQL, Tailwind CSS | Sub-1.2s LCP, 95+ Google Lighthouse scores across low-bandwidth links | Public grievance redressing and citizen-to-municipality workflow management portal. |
-| **GitHub City 3D** | Three.js, WebGL, React, GitHub GraphQL API | Procedural city skyline ($H \propto \log_2(\text{bytes})$), 60 FPS via GPU InstancedMesh | Interactive 3D data visualization transforming source code repositories into cyberpunk skylines. |
-| **Air Kalam** | MediaPipe, OpenCV, Python, NumPy | 60 Hz landmark tracking, virtual palette selection, canvas overlay | Contactless air-canvas virtual writing system using real-time index fingertip tracking. |
+| **BioSecure AI** | Python, ArcFace, BLAS, Supabase pgvector, Flask, Pytest | 512D ArcFace, $<1.0\text{ ms}$ CPU BLAS match, EWMA drift ($\alpha = 0.30$), $>98.4\%$ on 249 portraits, 308 tests | Official COER University pilot across 829 students (10 programs, 1,000+ logs) & dual-gate hostel curfew system. |
+| **COER-HMS** | React 19, Express 5, JWT, Bcrypt, Python ETL | 13 clinical & billing EHR tables + streamed Python ETL migrating 930,631 records (`2018–2026`) | Hospital information system & verified 21-dataset archive for COER Ayurveda Hospital. |
+| **ZeroLag** | React 19, TypeScript, RxDB (Dexie), Supabase Realtime, Clerk JWT | Local IndexedDB + leader election, rate-limited Gemini 2.5 parsing, 91 Perf / 100 A11y+SEO | Offline-first collaborative PWA live at `zero-lag-utms.vercel.app`. |
+| **AuraMeet (NexusStream-RTC)** | WebRTC, Socket.IO, Redis pub/sub, Node.js, Helmet | Redis `3600s` TTL ephemeral cleanup, rate limiting, Air Draw, Jest/Supertest CI | Ephemeral P2P video & captioning platform live at `nexusstream-rtc.onrender.com`. |
+| **GlucoTrack AI** | Python, Gemini 1.5/2.0 Flash Vision, SQLite3 / PostgreSQL, PWA | 7-segment glucometer LCD OCR, 5-zone TIR, ADAG eA1c, Glycemic Variability (`CV%`) | AI-assisted diabetes telemetry & food/glucose analytics platform. |
+| **Occasions** | Next.js 15, TypeScript, NextAuth.js, MongoDB, Tailwind CSS | NextAuth RBAC, debounced search filtering, capacity constraints, CSV export | Event registration & attendee management platform live at `occassions.vercel.app`. |
+| **TraceAI** | Python, FastAPI, YOLOv8, InsightFace, OpenCV | Multi-camera detection with cross-camera 512D embedding association | Multi-camera surveillance prototype for subject tracking across video feeds. |
+| **GitHub City 3D** | Three.js, WebGL, React, GitHub API | Procedural city skyline ($H \propto \log_2(\text{bytes})$), 60 FPS via `InstancedMesh` | Interactive 3D visualization transforming source repositories into skylines. |
 
-*In addition to these flagship systems, the portfolio indexes 10 further production applications including Anti-Spoofing Verification, Smart Traffic Analysis, DocBot, Air-Mouse, Maya, ASL Translator, Voice2Code, Emotion Music, SHEro, and Surgical Tool Detection.*
+*In addition to these flagship systems, the portfolio indexes SevaSetu, Anti-Spoofing Verification, Smart Traffic Analysis, DocBot, Air-Mouse, Maya, ASL Translator (MediaPipe + TensorFlow/Keras LSTM), Voice2Code, Emotion Music, SHEro, Surgical Tool Detection, and Air-Kalam.*
 
 ---
 

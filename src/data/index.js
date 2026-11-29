@@ -1,25 +1,65 @@
 export const profile = {
   name: 'Arnav Pundir',
-  tagline: 'AI Engineer & Full Stack Engineer | Competitive Coding Lead @ D-Coders Squad',
+  tagline: 'Full-Stack Software Engineer & Applied AI Systems Builder | Lead @ D-Coders Squad',
   location: 'Roorkee, India',
   email: 'arnavp128@gmail.com',
   phone: '+91 70606 75133',
   github: 'https://github.com/ArnavPundir22',
   linkedin: 'https://www.linkedin.com/in/arnav-pundir128ap',
   dcoders: 'https://dcoderssquad.com',
-  cvUrl: '/Documents/Arnav_Pundir_Comprehensive_Resume.pdf',
+  cvUrl: '/Documents/Arnav_Pundir_Resume.pdf',
   photo: '/images/man1.webp',
   photoAlt: 'Arnav Pundir — AI Engineer & Full Stack Engineer',
   bio: [
-    "I am an exceptional AI Engineer & Full Stack Engineer specializing in high-throughput distributed architectures, real-time computer vision pipelines, and resilient offline-first web applications. With a foundation built on deep algorithmic optimization and modern full-stack engineering (React.js, Next.js 15, TypeScript, Node.js, and Python), I architect systems designed for low latency, zero-logging privacy, and high fault tolerance. My engineered platforms range from distributed forensic facial tracking and trajectory reconstruction (TraceAI) to local-first reactive project managers (ZeroLag with RxDB/Supabase) and real-time collaborative WebRTC video streaming (AuraMeet). Alongside building production software, I direct competitive programming and algorithmic masterclasses as the Competitive Coding Lead at D-Coders Squad (COER University), mentoring over 200 developers. An active open-source contributor, I secured Global Rank #70 in Nexus Spring of Code '26 with 13 merged pull requests across 5 production codebases."
+    "I am a Full-Stack Software Engineer and Applied AI Systems Builder specializing in real-time web platforms, offline-first architectures, and applied computer vision pipelines. Working across React 19, Next.js 15/16, TypeScript, Node.js, and Python (FastAPI/Flask), I build software backed by empirical testing—spanning biometric verification (BioSecure AI for COER University's 829-student pilot), hospital EHR/ETL infrastructure (COER-HMS migrating 930,631 clinical records), offline-first collaborative sync (ZeroLag with RxDB/Supabase), and ephemeral WebRTC streaming (AuraMeet / NexusStream-RTC). At COER University, I serve as Competitive Coding Lead for D-Coders Squad and achieved Global Rank #70 in Nexus Spring of Code '26 with 17 merged pull requests across 10 external repositories."
   ],
   stats: [
     { value: 18, suffix: '+', label: 'Systems Engineered' },
+    { value: 17, suffix: '', label: 'Merged OSS PRs' },
     { value: 2, suffix: '+', label: 'Years Production Code' },
-    { value: 12, suffix: '+', label: 'Core Technologies' },
     { value: 5, suffix: '', label: 'Verified Credentials' },
   ],
 }
+
+// Ordered list shared across Navbar (desktop & mobile) and About resume selectors
+export const resumeProfiles = [
+  {
+    href: '/Documents/Arnav_Pundir_Resume.pdf',
+    icon: 'sparkles',
+    title: 'All-Rounder Resume',
+    subtitle: 'Full-Stack, Real-Time & Applied AI',
+    mobileLabel: 'All-Rounder (Recommended)',
+    accent: 'text-emerald-400',
+    bgTint: 'bg-emerald-500/10 text-emerald-400 group-hover:bg-emerald-500/20',
+  },
+  {
+    href: '/Documents/Arnav_Pundir_Comprehensive_Resume.pdf',
+    icon: 'file',
+    title: 'Comprehensive Resume',
+    subtitle: 'Full SDE & Institutional Profile',
+    mobileLabel: 'Comprehensive Profile',
+    accent: 'text-purple-400',
+    bgTint: 'bg-cyan-500/10 text-cyan-400 group-hover:bg-cyan-500/20',
+  },
+  {
+    href: '/Documents/Arnav_Pundir_FullStack_Resume.pdf',
+    icon: 'code',
+    title: 'Full-Stack Resume',
+    subtitle: 'React, Next.js, Node & APIs',
+    mobileLabel: 'Full-Stack Specialization',
+    accent: 'text-cyan-400',
+    bgTint: 'bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20',
+  },
+  {
+    href: '/Documents/Arnav_Pundir_AI_Resume.pdf',
+    icon: 'brain',
+    title: 'AI & Computer Vision',
+    subtitle: 'ArcFace, YOLO, Gemini Vision & PyTorch',
+    mobileLabel: 'AI & Vision Specialization',
+    accent: 'text-blue-400',
+    bgTint: 'bg-purple-500/10 text-purple-400 group-hover:bg-purple-500/20',
+  },
+]
 
 export const roles = [
   'AI Engineer & Systems Architect',
@@ -36,22 +76,22 @@ export const experience = [
     title: 'Competitive Coding Lead',
     company: 'D-Coders Squad (COER University)',
     location: 'Roorkee, India',
-    period: 'Aug 2024 – Present',
+    period: 'Jan 2025 – Present',
     description: [
-      'Direct the competitive programming division at D-Coders Squad, the official technical community of COER University, conducting rigorous masterclasses in algorithm design, asymptotic complexity analysis, and advanced Data Structures & Algorithms.',
-      'Architect automated coding contests, coordinate technical code reviews, mentor 200+ engineers across full-stack development, and co-led executive pilot sensitization sessions for the BioSecure AI attendance system in front of university leadership.',
-      'Lead university delegation teams in national hackathons, competitive coding tournaments, and collaborative research initiatives.'
+      'Direct competitive coding workshops (dynamic programming, graph algorithms, complexity analysis) and student mentorship for D-Coders Squad, the official technical club of COER University.',
+      'Organized campus coding competitions (Feb & Sep 2026) and code reviews for COER CSE cohorts, and co-led executive pilot briefings for BioSecure AI before university leadership.',
+      'Guide university teams across inter-collegiate hackathons, algorithmic contests, and collaborative software systems projects.'
     ]
   },
   {
-    title: 'AI & Full Stack Engineer',
-    company: 'SparkTech Web Solutions • Client & Independent Projects',
+    title: 'Freelance Full-Stack Developer',
+    company: 'SparkTech Web Solutions • Client & Institutional Systems',
     location: 'Roorkee, India',
     period: 'Jan 2024 – Present',
     description: [
-      'Architected and deployed SevaSetu, a high-performance commercial service-booking platform built on React.js, Python (Flask), and RESTful microservices, serving 1,000+ active end-users with dynamic scheduling.',
-      'Engineered ultra-premium cinematic WebGL portals (Hotel Pacific, Hotel Sachin) utilizing Three.js, GSAP, and Framer Motion for hardware-accelerated 3D graphics and physics-driven scroll choreography.',
-      'Implemented route-level lazy loading, bundle chunking, and JSON-LD Technical SEO, cutting initial asset payload by 40%, accelerating FCP, and consistently maintaining 95+ Google Lighthouse scores across Performance, Accessibility, Best Practices, and SEO.'
+      'Built full-stack COER-HMS EHR portal for COER Ayurveda Hospital (React 19, Express 5, JWT, Bcrypt) across 13 clinical and billing tables, and engineered a streamed Python ETL pipeline migrating 930,631 records (2018–2026) across 21 datasets.',
+      'Delivered client web portals and admin dashboards for Sharthi Biotech (under formal SLA/UAT delivery agreement) and Khale Wellness (Next.js 16, React 19, Framer Motion) alongside interactive WebGL showcases (Hotel Pacific, Hotel Sachin).',
+      'Optimized React and Vite production builds with route-level code splitting and JSON-LD Technical SEO, verified at 97 Desktop / 96 Mobile Performance and 100 Accessibility / Best Practices / SEO in headless Google Lighthouse.'
     ]
   }
 ]
@@ -60,12 +100,12 @@ export const openSource = [
   {
     role: 'Core Contributor',
     organization: "Nexus Spring of Code (NSoC '26) & GSSoC",
-    period: 'Apr 2026 – Jun 2026',
-    rank: 'Ranked #70',
+    period: 'Apr 2026 – Sep 2026',
+    rank: 'Global Rank #70',
     description: [
-      'Attained Global Rank #70 among international contributors in Nexus Spring of Code (NSoC \'26) by architecting 13 merged Pull Requests across 5 production-grade open-source codebases.',
-      'Hardened session security by implementing rotating HttpOnly cookie authentication and integrated Fernet symmetric encryption for sensitive user records at rest.',
-      'Eliminated cross-site request vectors with strict CORS policy enforcement, and elevated frontend responsiveness with server-side pagination, debounced query pipelines, and skeleton feedback.'
+      'Attained Global Rank #70 among international contributors in Nexus Spring of Code (NSoC \'26) with 17 merged Pull Requests across 10 external open-source repositories.',
+      'Hardened session security by migrating localStorage tokens to rotating HttpOnly cookie pairs (access + refresh with silent refresh) and encrypting PII records at rest with Fernet symmetric cryptography.',
+      'Eliminated cross-origin attack vectors through strict CORS enforcement, added Safe Browsing timeout retries and baseline backend tests, and shipped server-side pagination and skeleton loading.'
     ]
   }
 ]
@@ -75,131 +115,130 @@ export const skillCategories = {
     tag: 'Core Syntax & Logic',
     skills: [
       { name: 'C++', highlight: 'Competitive Programming / STL / DSA', level: 85 },
-      { name: 'Python', highlight: 'AI / CV Pipelines & Backend', level: 92 },
-      { name: 'TypeScript', highlight: 'Type-Safe Full-Stack Architecture', level: 85 },
-      { name: 'JavaScript (ES6+)', highlight: 'Modern Async, Canvas & DOM APIs', level: 90 },
-      { name: 'SQL', highlight: 'Relational Schemas & Query Optimization', level: 80 },
+      { name: 'Python', highlight: 'AI / CV Pipelines, ETL & FastAPI/Flask', level: 92 },
+      { name: 'TypeScript', highlight: 'Type-Safe Full-Stack Architecture', level: 88 },
+      { name: 'JavaScript (ES6+)', highlight: 'Modern Async, Canvas & Web APIs', level: 90 },
+      { name: 'SQL', highlight: 'Relational Schemas, RLS & Query Tuning', level: 82 },
     ]
   },
   'Frontend & 3D': {
     tag: 'Interface Engineering',
     skills: [
-      { name: 'React 19 & Next.js 15', highlight: 'App Router, Server Actions, SSR & SSG', level: 92 },
-      { name: 'Tailwind CSS', highlight: 'Fluid Design Systems & Glassmorphism', level: 92 },
-      { name: 'Three.js / WebGL', highlight: '3D Geometry, Lighting & Cameras', level: 78 },
-      { name: 'Framer Motion', highlight: 'Physics-Based Gesture & Scroll Animations', level: 88 },
-      { name: 'GSAP', highlight: 'ScrollTrigger Timelines & Orchestration', level: 80 },
+      { name: 'React 19 & Next.js 15/16', highlight: 'App Router, Server Actions, SSR & Code Splitting', level: 92 },
+      { name: 'Tailwind CSS', highlight: 'Responsive Design Systems & Accessibility', level: 92 },
+      { name: 'Three.js / WebGL', highlight: '3D InstancedMesh, Lighting & Shaders', level: 78 },
+      { name: 'Framer Motion & GSAP', highlight: 'Physics Gestures & Scroll Choreography', level: 88 },
     ]
   },
   'AI & Computer Vision': {
     tag: 'Intelligent Systems',
     skills: [
-      { name: 'YOLOv8', highlight: 'Real-Time Object & Vehicle Tracking', level: 88 },
-      { name: 'InsightFace (ArcFace)', highlight: '512D Facial Embeddings & Cosine Search', level: 88 },
-      { name: 'OpenCV', highlight: 'Video Feeds & Image Matrix Processing', level: 90 },
-      { name: 'MediaPipe', highlight: 'Hand Landmarks & Gesture Recognition', level: 84 },
-      { name: 'TensorFlow / CNNs', highlight: 'Neural Classification & ASL Translation', level: 80 },
-      { name: 'Gemini API / LLMs', highlight: 'Natural Language Pipelines & Doc Assistant', level: 86 },
+      { name: 'InsightFace (ArcFace)', highlight: '512D Embeddings, CPU BLAS & Pose-Gated Drift', level: 90 },
+      { name: 'YOLOv8 & OpenCV', highlight: 'Real-Time Detection, Video & Matrix Processing', level: 88 },
+      { name: 'Gemini 2.5 & Vision AI', highlight: 'OCR, Multimodal Task & Clinical Parsing', level: 88 },
+      { name: 'PyTorch & TensorFlow/Keras', highlight: 'Neural Nets, LSTM Temporal & Spoof Detection', level: 82 },
+      { name: 'MediaPipe', highlight: '21-Point Hand, Face & Pose Landmarks', level: 85 },
     ]
   },
   'Backend & Real-Time': {
     tag: 'System Architecture',
     skills: [
-      { name: 'Node.js & Express', highlight: 'Event-Driven Services & REST APIs', level: 85 },
-      { name: 'Flask / FastAPI', highlight: 'High-Throughput ML Model Serving', level: 88 },
-      { name: 'WebRTC', highlight: 'P2P Media Streaming & Data Channels', level: 82 },
-      { name: 'Redis', highlight: 'In-Memory Pub/Sub & Ephemeral State', level: 80 },
-      { name: 'RxDB & WebSockets', highlight: 'Offline-First Local Storage & Realtime Sync', level: 85 },
+      { name: 'Node.js & Express 5', highlight: 'REST APIs, JWT Auth, Helmet & Rate Limiting', level: 88 },
+      { name: 'FastAPI & Flask', highlight: 'ML Model Serving, RBAC & Streaming ETL', level: 88 },
+      { name: 'WebRTC & Socket.IO', highlight: 'P2P Media Streaming, Captions & Data Channels', level: 84 },
+      { name: 'Redis', highlight: 'Pub/Sub Adapter & Ephemeral TTL State', level: 82 },
+      { name: 'RxDB (IndexedDB / Dexie)', highlight: 'Offline-First Sync & Leader Election', level: 86 },
     ]
   },
-  'Databases & Storage': {
-    tag: 'Persistence & Security',
+  'Databases & Security': {
+    tag: 'Persistence & Auth',
     skills: [
-      { name: 'Supabase (pgvector)', highlight: 'PostgreSQL Vector Search & RLS Security', level: 88 },
-      { name: 'PostgreSQL', highlight: 'Relational Modeling & Foreign Key Constraints', level: 82 },
-      { name: 'MongoDB', highlight: 'Document Stores & Aggregate Pipelines', level: 82 },
-      { name: 'MySQL', highlight: 'ACID Relational Storage & Indexing', level: 80 },
+      { name: 'Supabase (pgvector)', highlight: 'PostgreSQL Vector Search & RLS Policies', level: 88 },
+      { name: 'PostgreSQL & MongoDB', highlight: 'Relational Modeling, Aggregations & Migrations', level: 84 },
+      { name: 'Clerk JWT & NextAuth.js', highlight: 'Session Security, HttpOnly Cookies & RBAC', level: 84 },
+      { name: 'Fernet & CORS Hardening', highlight: 'PII Encryption at Rest & Origin Security', level: 82 },
     ]
   },
-  'Tools & Engineering': {
+  'Tools & Infrastructure': {
     tag: 'Workflow & Standards',
     skills: [
-      { name: 'Git & GitHub', highlight: 'Collaborative PR Workflows & CI/CD', level: 90 },
-      { name: 'Linux / Bash', highlight: 'Process Management & Shell Automation', level: 85 },
-      { name: 'Vite & Bundlers', highlight: 'ESM Builds & Performance Optimization', level: 92 },
-      { name: 'Fernet Cryptography', highlight: 'Data Encryption at Rest & Security', level: 80 },
+      { name: 'Git & GitHub Actions', highlight: 'Open-Source PR Workflows & CI/CD', level: 90 },
+      { name: 'Docker & Linux/Bash', highlight: 'Containerized Services & Shell Automation', level: 85 },
+      { name: 'Vite & Lighthouse', highlight: 'Chunk Splitting, Technical SEO & 97/100 Audits', level: 92 },
+      { name: 'Pytest & Jest/Supertest', highlight: 'Unit Suites (308 Tests) & Stress Testing', level: 84 },
     ]
   }
 }
 
 export const skills = {
   Languages: [
-    { name: 'C++', level: 80 },
-    { name: 'JavaScript', level: 85 },
-    { name: 'TypeScript', level: 80 },
-    { name: 'Python', level: 90 },
-    { name: 'SQL', level: 75 },
+    { name: 'C++', level: 85 },
+    { name: 'JavaScript', level: 90 },
+    { name: 'TypeScript', level: 88 },
+    { name: 'Python', level: 92 },
+    { name: 'SQL', level: 82 },
     { name: 'HTML/CSS', level: 90 },
   ],
   Frontend: [
-    { name: 'React.js', level: 85 },
-    { name: 'Next.js', level: 80 },
-    { name: 'Tailwind CSS', level: 90 },
-    { name: 'Three.js', level: 75 },
-    { name: 'GSAP', level: 80 },
-    { name: 'Framer Motion', level: 85 },
+    { name: 'React 19', level: 92 },
+    { name: 'Next.js 15/16', level: 88 },
+    { name: 'Tailwind CSS', level: 92 },
+    { name: 'Three.js', level: 78 },
+    { name: 'Framer Motion', level: 88 },
+    { name: 'RxDB', level: 86 },
   ],
   Backend: [
-    { name: 'Flask', level: 82 },
-    { name: 'WebRTC', level: 75 },
-    { name: 'Redis', level: 70 },
-    { name: 'REST APIs', level: 85 },
+    { name: 'Node.js / Express', level: 88 },
+    { name: 'FastAPI / Flask', level: 88 },
+    { name: 'WebRTC / Socket.IO', level: 84 },
+    { name: 'Redis', level: 82 },
+    { name: 'REST APIs / JWT', level: 88 },
   ],
   Databases: [
-    { name: 'MongoDB', level: 78 },
-    { name: 'PostgreSQL', level: 70 },
-    { name: 'MySQL', level: 75 },
+    { name: 'PostgreSQL / pgvector', level: 86 },
+    { name: 'MongoDB', level: 82 },
+    { name: 'MySQL / SQLite', level: 82 },
   ],
   Tools: [
-    { name: 'Git', level: 85 },
-    { name: 'GitHub', level: 85 },
-    { name: 'VS Code', level: 90 },
+    { name: 'Git & GitHub', level: 90 },
+    { name: 'Docker', level: 82 },
+    { name: 'Pytest / Jest', level: 84 },
   ],
 }
 
 export const projects = [
   {
     id: 3,
-    title: 'Face Recognition Attendance Web System — BioSecure AI Biometric Platform',
+    title: 'BioSecure AI — Biometric Attendance & Template Aging Platform',
     description:
-      'A full-stack automated biometric attendance platform selected for an official COER University pilot run. Deployed InsightFace ArcFace 512D facial embeddings paired with Supabase pgvector search in PostgreSQL achieving 90%+ accuracy on live video feeds. Engineered a custom 3D Pose-Gated EWMA Embedding Drift Engine (α = 0.30) to monitor template aging and mitigate biometric degradation, multi-role access control (RBAC), automated SMTP alerts, and CSV exports.',
+      'Automated biometric attendance platform deployed for an official COER University pilot across 829 enrolled students (10 academic programs, 1,000+ attendance logs, plus a dual-gate 30 FPS hostel curfew system). Uses 512D InsightFace ArcFace embeddings with NumPy BLAS (<1.0 ms CPU match) and Supabase pgvector, achieving >98.4% empirical accuracy on 249 test portraits (cos >= 0.40) and cutting 10–15 min roll calls to <900 ms inference. Incorporates a 3D Pose-Gated EWMA Drift Engine (|Yaw| <= 25 deg, |Pitch| <= 20 deg, α = 0.30), Flask RBAC, SMTP drift alerts, 308 unit tests, and a 3,000-op concurrency benchmark.',
     tags: ['Python', 'Flask', 'InsightFace (ArcFace)', 'Supabase (pgvector)', 'PostgreSQL', 'OpenCV'],
     category: 'AI / CV',
     github: 'https://github.com/ArnavPundir22/Face-Attendance-System-Web-Version',
     live: null,
     featured: true,
     badge: 'Official COER University Pilot Run',
-    pilotHighlight: 'Selected for official COER University Executive Pilot Run — Sensitized & presented to senior university leadership for institutional attendance automation.',
+    pilotHighlight: 'Deployed in official COER University pilot (829 students, 10 programs, 1,000+ logs) & extended to dual-gate Girls Hostel curfew tracking.',
     image: '/images/insight-attend.webp',
     imageAlt: 'Face Recognition Attendance Web System — BioSecure AI biometric platform interface',
   },
   {
     id: 18,
     title: 'ZeroLag: Offline-First Collaborative Task Architecture',
-    description: 'A local-first, zero-latency collaborative project management architecture built on React 19, TypeScript, RxDB (IndexedDB), and Supabase PostgreSQL. Features optimistic state updates for instantaneous UI responsiveness, event-sourced background synchronization with Realtime WebSockets, Gemini Vision AI task parsing from whiteboard photos, and Clerk JWT + PostgreSQL Row Level Security (RLS). Fully installable as an offline-first PWA.',
-    tags: ['React 19', 'TypeScript', 'RxDB', 'Supabase (pg)', 'Clerk Auth', 'Tailwind CSS'],
+    description: 'Local-first collaborative PWA built with React 19, TypeScript, and RxDB (IndexedDB via Dexie + multi-tab leader election) for instantaneous local state writes. Synchronizes asynchronously with Supabase PostgreSQL over Realtime channels using operation logs, secured by Clerk JWT and PostgreSQL Row Level Security (RLS), and integrates rate-limited Gemini 2.5 / Vision AI functions for timetable image/spec parsing (91 Performance, 100 A11y/SEO in Lighthouse).',
+    tags: ['React 19', 'TypeScript', 'RxDB', 'Supabase (pg)', 'Clerk Auth', 'Gemini Vision'],
     category: 'Full-Stack',
     github: 'https://github.com/ArnavPundir22/ZeroLag',
-    live: null,
+    live: 'https://zero-lag-utms.vercel.app',
     featured: true,
     image: '/images/ZeroLag.webp',
     imageAlt: 'ZeroLag collaborative project management platform with offline-first architecture',
   },
   {
     id: 17,
-    title: 'Occasions — Enterprise Event Orchestration Platform',
+    title: 'Occasions — Event Orchestration & Registration Platform',
     description:
-      'A production event orchestration platform built on Next.js 15, TypeScript, and MongoDB, handling concurrent user traffic and dynamic attendee capacities for 500+ participants. Features role-based access control (RBAC) via NextAuth.js, debounced search algorithms reducing query latency by 40%, and automated CSV analytics exports.',
+      'Full-stack event orchestration and ticketing portal built on Next.js 15, TypeScript, and MongoDB. Features role-based access control (RBAC) via NextAuth.js, debounced search filtering, attendee capacity constraints, and organizer CSV analytics exports.',
     tags: ['Next.js 15', 'TypeScript', 'NextAuth.js', 'MongoDB', 'Tailwind CSS'],
     category: 'Full-Stack',
     github: 'https://github.com/ArnavPundir22/Occassions',
@@ -210,22 +249,22 @@ export const projects = [
   },
   {
     id: 1,
-    title: 'AuraMeet — Ephemeral Real-Time Video Streaming Suite',
+    title: 'AuraMeet (NexusStream-RTC) — Ephemeral P2P Video Suite',
     description:
-      'A scalable peer-to-peer WebRTC video communication suite with ephemeral in-memory Redis session management that automatically purges all chat and session logs upon disconnect. Features synchronized real-time Air Draw canvas collaboration using MediaPipe hand tracking for interactive whiteboarding over video feeds.',
-    tags: ['Node.js', 'Express', 'WebRTC', 'Redis', 'Canvas API'],
+      'Peer-to-peer WebRTC video conferencing and collaboration platform powered by Node.js, Express, Socket.IO, and Redis pub/sub adapters. Enforces ephemeral room lifecycles via Redis TTL keys (3600s) and hash cleanup that purge chat/session state on disconnect, backed by Helmet security headers, express-rate-limit (100 req / 15 min), live speech captions, Air Draw canvas collaboration, and Jest/Supertest CI.',
+    tags: ['Node.js', 'Express', 'WebRTC', 'Socket.IO', 'Redis'],
     category: 'Full-Stack',
-    github: 'https://github.com/ArnavPundir22/AuraMeet',
-    live: 'https://aurameet-88e9.onrender.com',
+    github: 'https://github.com/ArnavPundir22/BaatCheet',
+    live: 'https://nexusstream-rtc.onrender.com',
     featured: true,
     image: '/images/AuraMeet.webp',
-    imageAlt: 'AuraMeet Real-Time Video Chat App interface showing ephemeral video streams and chat.',
+    imageAlt: 'AuraMeet / NexusStream-RTC Real-Time Video Chat App interface showing ephemeral video streams and chat.',
   },
   {
     id: 2,
     title: 'TraceAI — Multi-Camera Forensic Surveillance Intelligence',
     description:
-      'A distributed forensic surveillance intelligence platform engineering real-time multi-camera tracking and trajectory reconstruction. Combines YOLOv8 spatial object detection with InsightFace biometric embeddings to identify, track, and assemble temporal movement maps of individuals across distributed video streams.',
+      'Multi-camera surveillance prototype exploring real-time person tracking and trajectory reconstruction across camera feeds. Combines YOLOv8 detection with InsightFace facial embeddings to associate and visualize subject appearances over time.',
     tags: ['Python', 'FastAPI', 'YOLOv8', 'InsightFace', 'OpenCV'],
     category: 'AI / CV',
     github: 'https://github.com/ArnavPundir22/TraceAI-Intelligent-Missing-Person-Suspect-Tracking-System',
@@ -236,13 +275,13 @@ export const projects = [
   },
   {
     id: 4,
-    title: 'SevaSetu — Production Service Booking Platform',
+    title: 'SevaSetu — Service Booking & Scheduling Portal',
     description:
-      'A commercial service booking portal engineered with React.js, Tailwind CSS, and a Flask REST API. Delivered a fully responsive scheduling interface with calendar integration, localized service dispatch, and live production deployment maintaining 95+ Lighthouse scores.',
-    tags: ['React.js', 'Flask', 'Tailwind CSS', 'REST API', 'MySQL'],
+      'Full-stack service discovery and scheduling prototype built with React.js, Tailwind CSS, and a Python/Flask REST API, structured for category search, calendar slot booking, and responsive provider views.',
+    tags: ['React.js', 'Flask', 'Tailwind CSS', 'REST API', 'Python'],
     category: 'Full-Stack',
     github: 'https://github.com/ArnavPundir22/SevaSetu',
-    live: 'https://sevasetu.app',
+    live: null,
     featured: true,
     image: '/images/sevasetu.webp',
     imageAlt: 'SevaSetu — Service Booking Platform dashboard with calendar and map',
@@ -316,14 +355,14 @@ export const projects = [
     id: 10,
     title: 'ASL Translator',
     description:
-      'American Sign Language translator using CNN models for real-time gesture classification from webcam feed. Converts hand signs to text with high accuracy.',
-    tags: ['Python', 'CNN', 'OpenCV', 'TensorFlow'],
+      'Real-time American Sign Language translator extracting MediaPipe face, pose, and hand landmarks classified with a TensorFlow/Keras LSTM temporal network, paired with automated webcam dataset collection and a Streamlit interface.',
+    tags: ['Python', 'MediaPipe', 'TensorFlow/Keras', 'LSTM'],
     category: 'AI / CV',
     github: 'https://github.com/ArnavPundir22/ASL-translator',
     live: null,
     featured: false,
     image: '/images/asl-translator.webp',
-    imageAlt: 'ASL Translator — hand sign recognition with CNN neural network',
+    imageAlt: 'ASL Translator — hand sign recognition using MediaPipe landmarks and LSTM network',
   },
   {
     id: 11,
@@ -437,15 +476,15 @@ export const certifications = [
     title: 'GirlScript Summer of Code 2026 — Accepted (Contributor / Mentee)',
     issuer: 'GirlScript Summer of Code (GSSoC)',
     badge: 'github',
-    description: 'Accepted in GSSoC 2026 Open Source Track as Contributor / Mentee; official contribution period starts 15 May 2026.',
+    description: 'Accepted in GSSoC 2026 Open Source Track as Contributor / Mentee (Apr–Sep 2026 cycle), collaborating with maintainers across production repositories.',
     color: '#ec4899',
     verificationUrl: 'https://gssoc.girlscript.org/profile/9d938472-12fc-4980-bbdb-ee3f137552f0',
   },
   {
-    title: 'Nexus Spring of Code 2026 — Contributor',
+    title: 'Nexus Spring of Code 2026 — Global Rank #70',
     issuer: 'Nexus Spring of Code (NSoC)',
     badge: 'github',
-    description: "Completed NSoC '26 open-source program, actively collaborating on projects with mentors and community to achieve Global Rank 70.",
+    description: "Completed NSoC '26 open-source program (Apr–Sep 2026 cycle), authoring 17 merged Pull Requests across 10 external repositories to achieve Global Rank #70.",
     color: '#8b5cf6',
     verificationUrl: 'https://drive.google.com/drive/folders/1Y9uOCb0bdL6XBZF77tvt6ZTIpuessB5h',
   },
@@ -480,48 +519,48 @@ export const faqData = [
     id: 1,
     category: 'Engineering Philosophy',
     question: "What are Arnav Pundir's core areas of technical expertise and engineering philosophy?",
-    answer: "Arnav Pundir is an AI & Full-Stack Systems Engineer specializing in real-time computer vision (YOLOv8, InsightFace), zero-latency local-first web architectures (RxDB, Supabase), and low-latency WebRTC media streaming. His engineering philosophy adheres strictly to algorithmic efficiency, clean data-flow contracts, and zero defensive bloat — prioritizing sub-millisecond execution, offline durability, and 95+ Google Lighthouse scores across production deployments."
+    answer: "Arnav Pundir is a Full-Stack Software Engineer and Applied AI Systems Builder working across React 19, Next.js 15/16, TypeScript, Node.js, and Python (FastAPI/Flask). He focuses on evidence-backed engineering—combining local-first IndexedDB architectures, ephemeral WebRTC media rooms, hospital ETL/EHR systems (COER-HMS), and real-time computer vision (BioSecure AI)—while verifying builds through automated tests and Google Lighthouse audits (96–97 Performance, 100 Accessibility/SEO)."
   },
   {
     id: 2,
     category: 'Biometrics & Computer Vision',
     question: 'What is BioSecure AI and how does its face recognition architecture function?',
-    answer: 'BioSecure AI is an advanced production-grade automated biometric attendance platform selected for an official COER University pilot run across 1,126+ students. The architecture extracts 512-dimensional ArcFace facial embeddings from video streams and performs vector matching in Supabase pgvector (PostgreSQL) using sub-millisecond CPU BLAS matrix dot products with 90%+ recognition accuracy. To combat template aging and drift, it incorporates a custom 3D Pose-Gated EWMA Embedding Drift Engine (alpha = 0.30), paired with multi-role RBAC access control, automated SMTP notifications, and CSV analytics.'
+    answer: 'BioSecure AI is an automated biometric attendance platform deployed in an official COER University pilot across 829 enrolled students (10 academic programs, 1,000+ attendance logs, and a dual-gate 30 FPS hostel curfew system). It extracts 512-dimensional InsightFace ArcFace embeddings matched via sub-millisecond CPU BLAS dot-product operations (<1.0 ms) and Supabase pgvector, achieving >98.4% empirical recognition across 249 test portraits (cos >= 0.40) and cutting 10–15 min roll calls to <900 ms inference. A 3D Pose-Gated EWMA Drift Engine (|Yaw| <= 25 deg, |Pitch| <= 20 deg, alpha = 0.30) handles template aging alongside Flask RBAC, SMTP drift alerts, 308 unit tests, and a 3,000-op concurrency stress benchmark.'
   },
   {
     id: 3,
     category: 'Local-First Architecture',
     question: 'How does ZeroLag achieve zero server-roundtrip reactivity for local-first applications?',
-    answer: 'ZeroLag delivers 0ms perceived mutation latency by executing all state changes against client-side IndexedDB using RxDB reactive observables within a React 19 and TypeScript architecture. Background replication to Supabase PostgreSQL occurs asynchronously over event-sourced WebSockets using Lamport timestamp conflict resolution. It also features Gemini 1.5 Vision API integration to ingest whiteboard photos into topologically sorted Kanban tasks, operating as an installable offline Progressive Web App (PWA).'
+    answer: 'ZeroLag (zero-lag-utms.vercel.app) persists mutations locally in client-side IndexedDB via RxDB (Dexie storage) and multi-tab leader election within a React 19 and TypeScript architecture, rendering state updates locally without waiting on network roundtrips. Background sync communicates with Supabase PostgreSQL via operation logs and Realtime channels, protected by Clerk JWT verification and PostgreSQL Row Level Security (RLS), alongside rate-limited Vercel serverless Gemini 2.5 / Vision AI functions for timetable image/spec parsing.'
   },
   {
     id: 4,
     category: 'Community Leadership',
     question: 'What leadership and community engineering roles has Arnav Pundir held?',
-    answer: 'Arnav serves as the Competitive Coding Lead at D-Coders Squad, the official technical community of COER University. In this role, he designs algorithmic problem sets, directs competitive programming workshops, conducts system architecture reviews, and mentors a community of 200+ engineers in Data Structures, Algorithms, and production development. He also co-directed the executive technical demonstration of the BioSecure AI platform before senior university leadership.'
+    answer: 'Arnav serves as the Competitive Coding Lead at D-Coders Squad, the official technical club of COER University (Jan 2025 – Present). In this role, he directs competitive coding contests (Feb & Sep 2026) and DSA/system-design workshops (dynamic programming, graph algorithms, complexity analysis) for COER CSE students, conducts code reviews, and co-led executive pilot briefings for the BioSecure AI platform before senior university leadership.'
   },
   {
     id: 5,
     category: 'Academics & Honors',
     question: 'What academic background, competitive programming ratings, and honors does Arnav Pundir hold?',
-    answer: "Arnav is pursuing a Bachelor of Technology in Computer Science & Engineering (2024–2028) at COER University, Roorkee. In open-source and algorithmic competitions, he achieved Global Rank #70 in Nexus Spring of Code 2026 (NSoC '26) with 13 merged PRs across 5 codebases, is an accepted contributor for GirlScript Summer of Code 2026 (GSSoC '26), ranks in the top 15.6% globally on LeetCode with 350+ solved problems, and holds professional certifications from Google Cloud, Microsoft Azure AI, and GitHub."
+    answer: "Arnav is pursuing a Bachelor of Technology in Computer Science & Engineering (2024–2028) at COER University, Roorkee. In open-source software, he achieved Global Rank #70 in Nexus Spring of Code 2026 (NSoC '26) with 17 merged Pull Requests across 10 external repositories and was selected for GirlScript Summer of Code 2026 (GSSoC '26). He ranks in the top 15.6% globally on LeetCode with 350+ solved problems and holds verified credentials from Microsoft Learn Azure AI Vision, Google Cloud, and GitHub."
   },
   {
     id: 6,
     category: 'Machine Learning & Systems',
     question: 'What machine learning, deep learning, and computer vision systems has Arnav built?',
-    answer: 'Arnav has engineered 18+ high-impact software systems, including TraceAI (distributed forensic surveillance platform reconstructing cross-camera trajectories with YOLOv8 and InsightFace), BioSecure AI (512D ArcFace facial attendance system with 3D pose gating), Anti-Spoofing System (dual-stream liveness detection using FFT texture analysis and blink verification), Traffic Analysis System (real-time vehicle flow classification and lane density estimation), Air-Mouse and Air-Kalam (touchless MediaPipe hand tracking interfaces), ASL Translator (CNN gesture classification with >92% accuracy), and Surgical Tool Detection (YOLOv8 laparoscopy instrument tracking).'
+    answer: 'Across AI, computer vision, and full-stack clinical data systems, Arnav has built BioSecure AI (512D ArcFace biometric attendance + 3D Pose-Gated EWMA drift), GlucoTrack AI (Gemini 1.5/2.0 Flash Vision 7-segment glucometer OCR with ADAG eA1c and Time-In-Range analytics), COER-HMS (streamed Python ETL migrating 930,631 hospital records across 21 datasets), TraceAI (YOLOv8 + InsightFace multi-camera tracking), Anti-Spoofing (liveness detection), Traffic Analysis (YOLOv8 flow estimation), Air-Mouse & Air-Kalam (MediaPipe gesture interfaces), ASL Translator (MediaPipe landmark + TensorFlow/Keras LSTM sequence classification), and Surgical Tool Detection.'
   },
   {
     id: 7,
     category: 'Production Architecture Stack',
     question: "What full-stack and cloud technologies form Arnav's production architecture stack?",
-    answer: "Arnav's production stack encompasses modern frontend systems (React 19, Next.js 15, TypeScript, Tailwind CSS, Three.js/WebGL, Framer Motion), backend runtimes (Node.js/Express, Python/Flask, FastAPI), low-latency networking (WebRTC mesh streaming, Redis in-memory session management), database persistence (PostgreSQL, Supabase pgvector, MongoDB, MySQL, RxDB/IndexedDB), and security layers (Clerk JWT, Row Level Security, Fernet symmetric cryptography, HttpOnly cookie rotation)."
+    answer: "Arnav's production stack encompasses React 19, Next.js 15/16, TypeScript, Tailwind CSS, Three.js/WebGL, and Framer Motion on the frontend; Node.js, Express 5, FastAPI, Flask, Socket.IO, WebRTC, and Redis (TTL 3600s pub/sub) on the backend; PostgreSQL, Supabase pgvector, MongoDB, SQLite, and RxDB (IndexedDB) for persistence; and Clerk JWT, PostgreSQL RLS, rotating HttpOnly cookies, Fernet encryption, strict CORS, Helmet, and Docker for security and deployment."
   },
   {
     id: 8,
     category: 'Career & Contact',
     question: 'How can engineering recruiters, collaborators, and clients get in touch with Arnav?',
-    answer: 'Arnav is available for software engineering internships, AI engineering roles, and full-stack systems engineering opportunities worldwide. Based in Roorkee, Uttarakhand, India (IST, UTC+5:30), he is open to remote roles and relocation. Engineering recruiters and collaborators can reach him via email at arnavp128@gmail.com, telephone at +91 70606 75133, LinkedIn at linkedin.com/in/arnav-pundir128ap, or inspect his open-source systems on GitHub at github.com/ArnavPundir22.'
+    answer: 'Arnav is available for Software Engineering, Full-Stack Developer, and Applied AI Engineer internships across India (NCR, remote, or relocation). Based in Roorkee, Uttarakhand, India (IST, UTC+5:30), recruiters can reach him via email at arnavp128@gmail.com, phone at +91 70606 75133, LinkedIn at linkedin.com/in/arnav-pundir128ap, GitHub at github.com/ArnavPundir22, or download his All-Rounder, Comprehensive, Full-Stack, and AI resumes directly from this portfolio.'
   },
 ]
