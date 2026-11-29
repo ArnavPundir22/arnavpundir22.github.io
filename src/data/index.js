@@ -145,7 +145,7 @@ export const skillCategories = {
     skills: [
       { name: 'Node.js & Express 5', highlight: 'REST APIs, JWT Auth, Helmet & Rate Limiting', level: 88 },
       { name: 'FastAPI & Flask', highlight: 'ML Model Serving, RBAC & Streaming ETL', level: 88 },
-      { name: 'WebRTC & Socket.IO', highlight: 'P2P Media Streaming, Captions & Data Channels', level: 84 },
+      { name: 'WebRTC & Socket.IO', highlight: 'P2P Media Streaming & Data Channels', level: 84 },
       { name: 'Redis', highlight: 'Pub/Sub Adapter & Ephemeral TTL State', level: 82 },
       { name: 'RxDB (IndexedDB / Dexie)', highlight: 'Offline-First Sync & Leader Election', level: 86 },
     ]
@@ -251,7 +251,7 @@ export const projects = [
     id: 1,
     title: 'AuraMeet (NexusStream-RTC) — Ephemeral P2P Video Suite',
     description:
-      'Peer-to-peer WebRTC video conferencing and collaboration platform powered by Node.js, Express, Socket.IO, and Redis pub/sub adapters. Enforces ephemeral room lifecycles via Redis TTL keys (3600s) and hash cleanup that purge chat/session state on disconnect, backed by Helmet security headers, express-rate-limit (100 req / 15 min), live speech captions, Air Draw canvas collaboration, and Jest/Supertest CI.',
+      'Peer-to-peer WebRTC video conferencing and collaboration platform powered by Node.js, Express, Socket.IO, and Redis pub/sub adapters. Enforces ephemeral room lifecycles via Redis TTL keys (3600s) and hash cleanup that purge chat/session state on disconnect, backed by Helmet security headers, express-rate-limit (100 req / 15 min), MediaPipe Air Draw canvas collaboration, and Jest/Supertest CI.',
     tags: ['Node.js', 'Express', 'WebRTC', 'Socket.IO', 'Redis'],
     category: 'Full-Stack',
     github: 'https://github.com/ArnavPundir22/BaatCheet',

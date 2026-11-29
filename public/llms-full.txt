@@ -131,7 +131,7 @@ Arnav Pundir serves as the **Competitive Coding Lead** for D-Coders Squad, the o
 - **Primary Tech Stack**: Node.js, Express, WebRTC, Socket.IO, `@socket.io/redis-adapter`, Redis, Helmet, `express-rate-limit`, HTML5 Canvas API, MediaPipe, Jest/Supertest.
 - **Ephemeral Redis Lifecycle & Security**:
   - Coordinates WebRTC peer signaling via Socket.IO and `@socket.io/redis-adapter` with Redis TTL keys (`setEx(..., 3600, "1")`) and hash cleanup (`hDel`) purging room and chat state when sessions end.
-  - Hardened with `Helmet` security headers, `express-rate-limit` (`100 req / 15 min`), live speech captions, synchronous Air Draw collaborative canvas over WebRTC data channels, and Jest/Supertest CI (`tests/server.test.js`).
+  - Hardened with `Helmet` security headers, `express-rate-limit` (`100 req / 15 min`), synchronous MediaPipe Air Draw collaborative canvas over WebRTC data channels, and Jest/Supertest CI (`tests/server.test.js`).
 - **Repository**: `https://github.com/ArnavPundir22/BaatCheet`
 - **Live Deployment**: `https://nexusstream-rtc.onrender.com`
 

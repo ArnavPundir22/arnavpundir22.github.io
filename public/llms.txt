@@ -60,7 +60,7 @@ As Competitive Coding Lead for D-Coders Squad (Jan 2025 – Present), he organiz
 
 ### 4. AuraMeet (NexusStream-RTC) — Ephemeral P2P Video Suite
 - **Description**: Peer-to-peer WebRTC video conferencing and collaboration suite powered by Node.js, Express, Socket.IO, and Redis pub/sub adapter.
-- **Key Specifications**: Ephemeral room lifecycle with Redis TTL keys (3600s) and hash cleanup purging chat/room state on disconnect, Helmet security headers, `express-rate-limit` (100 req / 15 min), live speech captions, Air Draw canvas collaboration, and Jest/Supertest CI.
+- **Key Specifications**: Ephemeral room lifecycle with Redis TTL keys (3600s) and hash cleanup purging chat/room state on disconnect, Helmet security headers, `express-rate-limit` (100 req / 15 min), MediaPipe Air Draw canvas collaboration, and Jest/Supertest CI.
 - **Repository**: https://github.com/ArnavPundir22/BaatCheet
 - **Live Demo**: https://nexusstream-rtc.onrender.com
 

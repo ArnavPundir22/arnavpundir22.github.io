@@ -113,3 +113,10 @@ Living status record to eliminate session amnesia across AI and human developmen
 - **Verification**: `npm run build` passed (`1.18s`), `python3 tests/run_e2e_tests.py -v` passed `19/19`, `dist/Documents/*.pdf` verified `1 page` each, all 9 local preview routes returned `HTTP 200`, and local Desktop Lighthouse scored `100` Perf / `100` A11y / `100` BP / `100` SEO.
 - **Data Parity**: Verified exact Q&A text parity across `src/data/index.js`, `index.html` JSON-LD `FAQPage`, `<noscript>`, `public/llms.txt`, and `public/llms-full.txt`.
 - **Next Step**: Review `git diff` in `/home/dell/arnavpundir22.github.io` and commit/push to `origin/main` to trigger live GitHub Pages deployment.
+
+---
+
+### NexusStream-RTC de7cb81 Sync Handoff — 2026-11-29
+- **Completed**: Removed stale `"live captions"` / `"live speech captions"` references from `src/data/index.js`, `index.html`, `public/llms.txt`, `public/llms-full.txt`, and `README.md`, replacing with `MediaPipe Air Draw`, and synced the 3 recompiled PDFs in `public/Documents/`.
+- **Verification**: Ran `python3 tests/run_e2e_tests.py` (`19/19` tests passing across Tiers 1–4, clean `npm run build`) and verified `Pages: 1` for all 4 PDFs in `dist/Documents/`.
+- **Next Step**: Push updated portfolio files + PDFs to `origin/main` when ready to publish the live update.
