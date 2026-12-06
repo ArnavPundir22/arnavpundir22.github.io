@@ -120,3 +120,13 @@ Living status record to eliminate session amnesia across AI and human developmen
 - **Completed**: Removed stale `"live captions"` / `"live speech captions"` references from `src/data/index.js`, `index.html`, `public/llms.txt`, `public/llms-full.txt`, and `README.md`, replacing with `MediaPipe Air Draw`, and synced the 3 recompiled PDFs in `public/Documents/`.
 - **Verification**: Ran `python3 tests/run_e2e_tests.py` (`19/19` tests passing across Tiers 1–4, clean `npm run build`) and verified `Pages: 1` for all 4 PDFs in `dist/Documents/`.
 - **Next Step**: Push updated portfolio files + PDFs to `origin/main` when ready to publish the live update.
+
+
+---
+
+### Gmail Signature Animated Avatar Hosting Handoff — 2026-12-06
+- **Completed**: Added `public/images/avatar-animated.gif` (148x148, 20 frames, 3D flip between `man1.png` portrait and custom `A` monogram on midnight-slate holding backdrop) for live Gmail email signature hosting.
+- **Verification**: Ran `npm run build` (`1.18s`), validated `public/sitemap.xml`, and passed `python3 tests/run_e2e_tests.py` (`19/19` across Tiers 1–4).
+- **Status**: Staged and pushed to `origin/main` for GitHub Pages deployment via `.github/workflows/deploy.yml`.
+- **What to Avoid**: Do not modify existing `.webp` portfolio portrait assets (`man1.webp`) or `public/logo.png` without explicit request.
+- **Next Step**: Verify `HTTP 200` on `https://arnavpundir22.github.io/images/avatar-animated.gif` after GitHub Pages deployment completes.

@@ -52,3 +52,13 @@ Record of technical decisions and architectural choices for Arnav Pundir Portfol
   - Duplicating the 4th resume `<a>` block manually across `Navbar.jsx` (desktop & mobile) and `About.jsx`: Rejected under DRY / Ponytail rules in favor of exporting `resumeProfiles` from `src/data/index.js`.
   - Adding `COER-HMS` and `GlucoTrack AI` cards without screenshots to `projects`: Rejected to avoid broken `<img>` fallbacks or synthetic screenshots; surfaced both systems cleanly in `experience` (SparkTech & Institutional Systems), `faqData`, `llms.txt`, and `llms-full.txt` while preserving all 19 verified `.webp` assets.
 - **Rationale:** Ensures 100% consistency between resume PDFs, React UI components, structured SEO/GEO graphs, and automated E2E parity checks without bloating the bundle or introducing unverified claims.
+
+
+---
+
+## 2026-12-06: Host Animated Gmail Signature Avatar in `public/images/avatar-animated.gif`
+- **Decision:** Added `public/images/avatar-animated.gif` as a standalone static asset in `public/images/` without modifying `src/` React components, `public/logo.png`, or `public/sitemap.xml`.
+- **Context:** Gmail strips CSS `@keyframes` and SVG scripts, and direct image uploads can flatten multi-frame GIFs. Hosting the animated GIF on the portfolio's GitHub Pages domain ensures reliable animation delivery across Gmail clients.
+- **Alternatives Considered:**
+  - Replacing `public/logo.png` globally or importing the GIF inside `src/`: Rejected under YAGNI and `CONSTRAINTS.md` to avoid unintended portfolio UI or favicon changes.
+- **Rationale:** Zero bundle impact on Vite build, preserves all SEO/AEO parity rules, and exposes a stable HTTPS URL (`https://arnavpundir22.github.io/images/avatar-animated.gif`).
